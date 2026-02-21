@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulting Services - ASSURE PROJECT CONSULTANTS</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+       <!-- style css -->
+    <link rel="stylesheet" href="../css/style.css">
+     <!-- Responsive css -->
+      <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <i class="fas fa-envelope"></i> <a href="mailto:info@assureproject.co.in">
+                        info@assureproject.co.in</a>
+                </div>
+                <div class="col-md-6 text-end">
+                    <i class="fas fa-phone-alt"></i> <a href="tel:+919113157210">+91-9113157210</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar with Custom Dropdown -->
+  <nav class="navbar">
+        <div class="container">
+            <div class="d-flex align-items-center">
+                <div class="logo-text">
+                    <img src="../assets/images/logo.jpeg" alt="Logo" style="position: absolute; top: 0px; width: 95px;">
+                </div>
+            </div>
+
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a class="nav-link" href="../index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../about.html">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="services.html">
+                        Our Services <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu-custom">
+                        <li><a class="dropdown-item-custom" href="project-management.html"><i class="fas fa-tasks"></i> Project Management</a></li>
+                        <li><a class="dropdown-item-custom" href="architecture-design.html"><i class="fas fa-drafting-compass"></i> Architecture & Structural Design</a></li>
+                        <li><a class="dropdown-item-custom" href="engineering-services.html"><i class="fas fa-cogs"></i> Engineering Services</a></li>
+                        <li><a class="dropdown-item-custom" href="quality-audit.html"><i class="fas fa-clipboard-check"></i> Quality & Execution Audit</a></li>
+                        <li><a class="dropdown-item-custom" href="consulting-services.html"><i class="fas fa-headset"></i> Consulting Services</a></li>
+                        <li><a class="dropdown-item-custom" href="technical-manpower.html"><i class="fas fa-users"></i> Technical Manpower Services</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../portfolio.html">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link contact-btn" href="../contact.html">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Consulting <span>Services</span></h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="services.html">Services</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Consulting Services</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Service Detail Section -->
+    <section class="service-detail-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8" data-aos="fade-right">
+                    <div class="service-main-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Consulting Services">
+                    </div>
+                    
+                    <h2 class="service-title">Expert <span>Consulting Services</span> for Your Projects</h2>
+                    
+                    <p class="service-description">At Assure Project Consultants, we provide comprehensive consulting services that guide you through every stage of your construction project. Our team of experienced consultants offers strategic advice, technical expertise, and practical solutions to help you make informed decisions and achieve your project goals.</p>
+                    
+                    <p class="service-description">Whether you need assistance with project feasibility, regulatory compliance, value engineering, or dispute resolution, our consultants bring decades of industry experience and deep technical knowledge to address your unique challenges and requirements.</p>
+
+                    <h3 class="mb-4" style="color: var(--primary-dark);">Our Consulting Domains</h3>
+                    
+                    <div class="consulting-domains">
+                        <div class="domain-item" data-aos="fade-up">
+                            <i class="fas fa-search"></i>
+                            <div>
+                                <h4>Feasibility Studies</h4>
+                                <p>Comprehensive analysis of project viability including technical, financial, and market assessments to guide investment decisions.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="domain-item" data-aos="fade-up" data-aos-delay="100">
+                            <i class="fas fa-gavel"></i>
+                            <div>
+                                <h4>Regulatory Compliance</h4>
+                                <p>Expert guidance on building codes, permits, environmental regulations, and statutory approvals for smooth project execution.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="domain-item" data-aos="fade-up" data-aos-delay="200">
+                            <i class="fas fa-chart-pie"></i>
+                            <div>
+                                <h4>Value Engineering</h4>
+                                <p>Systematic approach to optimize project costs while maintaining or improving quality, performance, and functionality.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="domain-item" data-aos="fade-up" data-aos-delay="300">
+                            <i class="fas fa-leaf"></i>
+                            <div>
+                                <h4>Sustainability Consulting</h4>
+                                <p>Green building consulting, energy efficiency optimization, and sustainable design solutions for environmentally conscious projects.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="domain-item" data-aos="fade-up" data-aos-delay="400">
+                            <i class="fas fa-balance-scale"></i>
+                            <div>
+                                <h4>Dispute Resolution</h4>
+                                <p>Expert assistance in contract disputes, claims management, and resolution through mediation or arbitration.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="domain-item" data-aos="fade-up" data-aos-delay="500">
+                            <i class="fas fa-chart-bar"></i>
+                            <div>
+                                <h4>Risk Management</h4>
+                                <p>Identification, assessment, and mitigation of project risks to minimize uncertainties and ensure successful outcomes.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="mb-4 mt-5" style="color: var(--primary-dark);">Key Consulting Areas</h3>
+                    
+                    <div class="row">
+                        <div class="col-md-6" data-aos="fade-up">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <i class="fas fa-building"></i>
+                                </div>
+                                <h3>Pre-Construction Consulting</h3>
+                                <p>Site analysis, feasibility studies, and project planning to establish a solid foundation for your project.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <i class="fas fa-file-contract"></i>
+                                </div>
+                                <h3>Contract Advisory</h3>
+                                <p>Expert advice on contract formulation, procurement strategies, and tender management.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                </div>
+                                <h3>Performance Optimization</h3>
+                                <p>Analysis and recommendations to optimize project performance, efficiency, and outcomes.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <i class="fas fa-clipboard-list"></i>
+                                </div>
+                                <h3>Due Diligence</h3>
+                                <p>Comprehensive project due diligence for investors, lenders, and stakeholders.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4" data-aos="fade-left">
+                    <div class="contact-info-box" style="background: var(--light-gray);">
+                        <h3 class="text-dark mb-4">Book a Consultation</h3>
+                        <form id="quickContactForm" onsubmit="return false;">
+                            <div class="mb-3">
+                                <input type="text" class="form-control form-control-lg" placeholder="Your Name" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" class="form-control form-control-lg" placeholder="Your Email" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="tel" class="form-control form-control-lg" placeholder="Your Phone" required>
+                            </div>
+                            <div class="mb-3">
+                                <select class="form-control form-control-lg">
+                                    <option>Select Consulting Area</option>
+                                    <option>Feasibility Study</option>
+                                    <option>Regulatory Compliance</option>
+                                    <option>Value Engineering</option>
+                                    <option>Sustainability</option>
+                                    <option>Risk Management</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 py-3"
+                                style="background: var(--primary-orange); border: none;" onclick="alert('Thank you for your interest! We will contact you soon.')">Schedule Consultation <i class="fas fa-calendar-check ms-2"></i></button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info-box mt-4" style="background: var(--primary-dark); color: white;">
+                        <h3 style="color: white;">Why Choose Our Consultants</h3>
+                        <ul class="benefits-list" style="list-style: none; padding: 0;">
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-check-circle" style="color: var(--primary-orange);"></i> 25+ Years Industry Experience</li>
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-check-circle" style="color: var(--primary-orange);"></i> Multi-disciplinary Expertise</li>
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-check-circle" style="color: var(--primary-orange);"></i> Proven Track Record</li>
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-check-circle" style="color: var(--primary-orange);"></i> Client-Centric Approach</li>
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-check-circle" style="color: var(--primary-orange);"></i> Innovative Solutions</li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-info-box mt-4">
+                        <h3 class="text-dark mb-3">Need Immediate Assistance?</h3>
+                        <div class="contact-detail" style="cursor: pointer;" onclick="window.location.href='tel:+919113157210'">
+                            <i class="fas fa-phone-alt"></i>
+                            <a href="tel:+919113157210">+91-9113157210</a>
+                        </div>
+                        <div class="contact-detail" style="cursor: pointer;" onclick="window.location.href='mailto:info@assureproject.co.in'">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@assureproject.co.in">info@assureproject.co.in</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="container" data-aos="fade-up">
+        <div class="cta-box">
+            <h2>Need Expert Consulting Advice?</h2>
+            <p>Let our experienced consultants help you navigate complex project challenges</p>
+            <a href="contact.html" class="btn">Consult With Us Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="margin-top: 80px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-widget">
+                        <a href="index.html"><img src="https://via.placeholder.com/95x95/0d1ea2/ffffff?text=ASSURE" alt="" style="width: 95px; margin-bottom: 10px;"></a>
+                        <h4>About Us</h4>
+                        <p>Assure Project Consultants Pvt. Ltd. is a trusted leader in providing innovative
+                            architectural, structural, and project management solutions.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-widget">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><i class="fas fa-chevron-right"></i> <a href="index.html">Home</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="about.html">About Us</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="services.html">Our Services</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="portfolio.html">Portfolio</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-widget">
+                        <h4>Contact Info</h4>
+                        <ul class="footer-links">
+                            <li><i class="fas fa-map-marker-alt"></i> 2343/33 Jamia Nagar No. 01, Near Jmaia (W), Delhi - 110025</li>
+                            <li><i class="fas fa-phone"></i> +91-9113157210</li>
+                            <li><i class="fas fa-phone"></i> +91-9113157204</li>
+                            <li><i class="fas fa-envelope"></i> info@assureproject.co.in</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>2026 © All rights reserved by Assure Project Consultants Pvt. Ltd.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MAIN FLOATING CTA BAR -->
+    <div class="cta-floating-bar" id="ctaBar">
+        <div class="cta-logo">
+            <div class="cta-logo-text">
+                <strong>ASSURE</strong>
+                CONSULTANTS
+            </div>
+        </div>
+        <div class="cta-items">
+            <a href="tel:+91-9113157210" class="cta-item">
+                <i class="fas fa-phone-alt"></i>
+                <span>
+                    <strong>Call Us</strong>
+                    <small class="small-text">+91-9113157210</small>
+                </span>
+            </a>
+            <a href="https://wa.me/919113157210" class="cta-item" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+                <span>
+                    <strong>WhatsApp</strong>
+                    <small class="small-text">24/7 Support</small>
+                </span>
+            </a>
+            <a href="mailto:info@assureproject.co.in" class="cta-item">
+                <i class="fas fa-envelope"></i>
+                <span>
+                    <strong>Email</strong>
+                    <small class="small-text">info@assureproject</small>
+                </span>
+            </a>
+        </div>
+        <a href="contact.html" class="cta-button">
+            Get a Quote
+            <i class="fas fa-arrow-right"></i>
+        </a>
+        <button class="cta-close" onclick="closeCTA()">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <!-- Alternative Floating Icons -->
+    <a href="https://wa.me/919113157210" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span class="float-tooltip">Chat on WhatsApp</span>
+    </a>
+    <a href="tel:+919113157210" class="call-float">
+        <i class="fas fa-phone-alt"></i>
+        <span class="float-tooltip">Call Now</span>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Close CTA Bar function
+        function closeCTA() {
+            document.getElementById('ctaBar').style.display = 'none';
+        }
+
+        // Hide/show on scroll
+        let lastScroll = 0;
+        const ctaBar = document.getElementById('ctaBar');
+
+        if (ctaBar) {
+            window.addEventListener('scroll', () => {
+                const currentScroll = window.pageYOffset;
+                if (currentScroll > lastScroll && currentScroll > 500) {
+                    ctaBar.classList.add('hide');
+                } else {
+                    ctaBar.classList.remove('hide');
+                }
+                lastScroll = currentScroll;
+            });
+        }
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('sticky');
+            } else {
+                navbar.classList.remove('sticky');
+            }
+        });
+
+        // Mobile menu toggle
+        function toggleMenu() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-link, .dropdown-item-custom').forEach(link => {
+            link.addEventListener('click', function () {
+                if (window.innerWidth <= 992) {
+                    document.getElementById('navMenu').classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

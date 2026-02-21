@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASSURE PROJECT CONSULTANTS
+Project Management | Design | Engineering | Quality</title>
+    <!-- Bootstrap 5 CSS (only for grid and components, not for dropdown) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- --------style.css-------------->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <i class="fas fa-envelope"></i> <a href="mailto: info@assureproject.co.in">
+                        info@assureproject.co.in</a>
+                </div>
+                <div class="col-md-6 text-end">
+                    <i class="fas fa-phone-alt"></i> <a href="tel:+91 91131 57210">+91-9113157210</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar with Custom Dropdown -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="d-flex align-items-center">
+                <div class="logo-text">
+                    <img src="./assets/images/logo.jpeg" alt="" style="    position: absolute;
+    top: 15px;
+    width: 95px;">
+                </div>
+            </div>
+
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        Our Services <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu-custom">
+                        <li><a class="dropdown-item-custom" href="#!"><i class="fas fa-tasks"></i> Project
+                                Management</a></li>
+                        <li><a class="dropdown-item-custom" href="#"><i class="fas fa-drafting-compass"></i>
+                                Architecture & Structural Design</a></li>
+                        <li><a class="dropdown-item-custom" href="#"><i class="fas fa-cogs"></i> Engineering
+                                Services</a></li>
+                        <li><a class="dropdown-item-custom" href="#"><i class="fas fa-clipboard-check"></i> Quality &
+                                Execution Audit</a></li>
+                        <li><a class="dropdown-item-custom" href="#"><i class="fas fa-headset"></i> Consulting
+                                Services</a></li>
+                        <li><a class="dropdown-item-custom" href="#"><i class="fas fa-users"></i> Technical Manpower
+                                Services</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Portfolio +</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link contact-btn" href="#">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Rest of the sections remain same as before -->
+    <!-- Hero Slider -->
+    <div id="heroSlider" class="carousel slide hero-slider" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="carousel-caption">
+                    <h2 data-aos="fade-down"><span>ASSURE</span>PROJECT</h2>
+                    <h3 data-aos="fade-up" data-aos-delay="300">CONSULTANTS PVT LTD</h3>
+                    <!-- <p data-aos="fade-up" data-aos-delay="600">ISO 9001:2015 Certified Company</p> -->
+                    <a href="#" class="slider-btn" data-aos="fade-up" data-aos-delay="900">Get Started <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="carousel-caption">
+                    <h2>Building <span>Excellence</span></h2>
+                    <h3>Since 1995</h3>
+                    <p>Delivering Quality Construction Solutions</p>
+                    <a href="#" class="slider-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="carousel-caption">
+                    <h2>Innovation in <span>Design</span></h2>
+                    <h3>Structural Engineering</h3>
+                    <p>Creating Sustainable Structures</p>
+                    <a href="#" class="slider-btn">View Projects <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroSlider" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroSlider" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- Services Grid -->
+    <section class="services-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3" data-aos="fade-up">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Architectural Services</h3>
+                        <p>Our Architectural services focus on creating innovative, functional, and aesthetically
+                            pleasing designs that meet the unique needs of each project.</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-drafting-compass"></i>
+                        </div>
+                        <h3>Structural Design</h3>
+                        <p>Our Structural Design Engineering services provide safe, efficient, and innovative solutions
+                            tailored to meet the unique needs of every project.</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <h3>Structural Audits</h3>
+                        <p>Our Structural Audit services ensure the safety, integrity, and longevity of your buildings
+                            through thorough inspections and assessments.</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <h3>Project Management</h3>
+                        <p>Our Project Management Consultancy services streamline planning, execution, and delivery of
+                            projects on time, within budget, and to the highest quality standards.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section with Image -->
+    <section class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+                            alt="About Gamma Consultants">
+                        <div class="about-experience">
+                            <span class="years">5+</span>
+                            <span class="text">Years of Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="about-content">
+                        <h2>About <span>Assure Project Consultants</span></h2>
+                        <p>A trusted leader in providing innovative architectural, structural, and project management
+                            solutions. Dedicated to excellence, we deliver exceptional services to our esteemed clients
+                            since 1995.</p>
+                        <p>With unwavering commitment, our expert team ensures the highest quality in design, detailed
+                            drawings, and comprehensive architectural, project management, and audit services that
+                            exceed your expectations. We combine technical expertise with creative design to bring your
+                            vision to life while prioritizing safety, efficiency, and sustainability.</p>
+
+                 <a href="#" class="read-more-btn">Discover More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Welcome Section -->
+    <section class="welcome-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Welcome To <span>M/s 1.5 Gamma Consultants Pvt. Ltd.</span>
+            </h2>
+            <p class="welcome-text" data-aos="fade-up" data-aos-delay="200">A trusted leader in providing innovative
+                architectural, structural, and project management solutions. Dedicated to excellence, we deliver
+                exceptional services to our esteemed clients. With unwavering commitment, our expert team ensures the
+                highest quality in design, detailed drawings, and comprehensive architectural, project management, and
+                audit services that exceed your expectations. We combine technical expertise with creative design to
+                bring your vision to life while prioritizing safety, efficiency, and sustainability. We sincerely thank
+                you for choosing us and trust in our expertise to bring your projects to life.</p>
+            <a href="#" class="read-more-btn" data-aos="fade-up" data-aos-delay="400">Read More About <i
+                    class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4" data-aos="zoom-in">
+                    <div class="stat-item">
+                        <span class="stat-number">5000</span>
+                        <p>Projects Completed</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-item">
+                        <span class="stat-number">100</span>
+                        <p>Lac+ Total Square Ft</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="stat-item">
+                        <span class="stat-number">500</span>
+                        <p>Satisfied Clients Executed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goals Section -->
+    <section class="goals-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Our Goals</h2>
+            <div class="goals-quote" data-aos="fade-up">
+                <i class="fas fa-quote-left"></i>
+                Fueled by a Passion for Innovation and Excellence, Our Objective is to Provide Exceptional Services,
+                Generating Sustainable Value for Our Clients Over the Long Term.
+                <i class="fas fa-quote-right"></i>
+            </div>
+            <div class="goals-grid">
+                <div class="goal-item" data-aos="fade-right">
+                    <div class="goal-icon">1</div>
+                    <p>Driven by innovation and excellence, our goal is to deliver high-quality services.</p>
+                </div>
+                <div class="goal-item" data-aos="fade-up">
+                    <div class="goal-icon">2</div>
+                    <p>Our goals are to innovate continuously and deliver exceptional client services to drive long-term
+                        success.</p>
+                </div>
+                <div class="goal-item" data-aos="fade-left">
+                    <div class="goal-icon">3</div>
+                    <p>We strive to achieve sustainable growth and make a positive impact on the world through our
+                        services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Mission Section -->
+    <section class="vision-mission-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6" data-aos="fade-right">
+                    <div class="vision-box">
+                        <h3>Our Vision</h3>
+                        <p>At M/s 1.5 Gamma Consultants Pvt. Ltd., our vision is to be a leading provider of innovative,
+                            sustainable, and reliable engineering and architectural solutions, recognized for our
+                            commitment to excellence and the successful delivery of every project. We aim to set the
+                            standard for quality, creativity, and efficiency in the construction and design industry,
+                            shaping the future of built environments across residential, commercial, and industrial
+                            sectors.</p>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-left">
+                    <div class="mission-box">
+                        <h3>Our Mission</h3>
+                        <p>At M/s 1.5 Gamma Consultants Pvt. Ltd., our mission is to deliver innovative, sustainable,
+                            and high-quality engineering and architectural solutions that exceed the expectations of our
+                            clients. We strive to provide exceptional services across every stage of a project, from
+                            conceptualization to completion, ensuring that each project is executed with precision,
+                            efficiency, and a commitment to excellence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Our Company Process</h2>
+            <p class="process-text" data-aos="fade-up">Our company employs a highly efficient and streamlined process to
+                deliver our products/services to clients. We follow a methodical approach that ensures each step of our
+                process is executed with precision and attention to detail.</p>
+        </div>
+    </section>
+
+    <!-- Services List -->
+    <section class="services-list-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Best Service For Our Client</h2>
+            <div class="services-grid-list">
+                <div class="service-list-item" data-aos="flip-left">
+                    <i class="fas fa-tasks"></i>
+                    <h4>Project Management</h4>
+                </div>
+                <div class="service-list-item" data-aos="flip-left" data-aos-delay="100">
+                    <i class="fas fa-drafting-compass"></i>
+                    <h4>Architectural Services</h4>
+                </div>
+                <div class="service-list-item" data-aos="flip-left" data-aos-delay="200">
+                    <i class="fas fa-draw-polygon"></i>
+                    <h4>Structural Design</h4>
+                </div>
+                <div class="service-list-item" data-aos="flip-left" data-aos-delay="300">
+                    <i class="fas fa-clipboard-check"></i>
+                    <h4>Structural Audits</h4>
+                </div>
+                <div class="service-list-item" data-aos="flip-left" data-aos-delay="400">
+                    <i class="fas fa-diagram-project"></i>
+                    <h4>Project Management Consulting</h4>
+                </div>
+                <div class="service-list-item" data-aos="flip-left" data-aos-delay="500">
+                    <i class="fas fa-industry"></i>
+                    <h4>Industrial and Steel Structures</h4>
+                </div>
+                <div class="service-list-item" data-aos="flip-left" data-aos-delay="600">
+                    <i class="fas fa-search"></i>
+                    <h4>Structural Peer Review</h4>
+                </div>
+                <div class="service-list-item" data-aos="flip-left" data-aos-delay="700">
+                    <i class="fas fa-cogs"></i>
+                    <h4>Engineering Services</h4>
+                </div>
+                <div class="service-list-item" data-aos="flip-left" data-aos-delay="800">
+                    <i class="fas fa-users"></i>
+                    <h4>Technical Manpower</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Our Values</h2>
+            <div class="values-grid">
+                <div class="value-item" data-aos="zoom-in">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>Safety First</h4>
+                </div>
+                <div class="value-item" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fas fa-star"></i>
+                    <h4>Quality First</h4>
+                </div>
+                <div class="value-item" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fas fa-users"></i>
+                    <h4>Customer Focus</h4>
+                </div>
+                <div class="value-item" data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fas fa-handshake"></i>
+                    <h4>Teamwork</h4>
+                </div>
+                <div class="value-item" data-aos="zoom-in" data-aos-delay="400">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Continuous Improvement</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="contact-info-box">
+                        <div class="contact-number">01</div>
+                        <p class="mb-4">286/2267, Motilal Nagar No. 1, Motilal Nagar, Goregaon West, Mumbai, Maharashtra
+                            400104</p>
+
+                        <h4 class="text-dark mb-3">Get in touch for any kind of help and information</h4>
+
+                        <div class="contact-detail">
+                            <i class="fas fa-phone-alt"></i>
+                            <a href="tel:+91 91131 57210">+91 940 570 7774</a>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-phone-alt"></i>
+                            <a href="tel:+9153218431414">+91 532 1843 1414</a>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto: info@assureproject.co.in"> info@assureproject.co.in</a>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>286/2274, Motilal Nagar No. 01, Near Siddharth Hospital, Goregaon (W), Mumbai - 400
+                                104</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="contact-info-box">
+                        <h3 class="text-dark mb-4">Quick Contact</h3>
+                        <form>
+                            <div class="mb-3">
+                                <input type="text" class="form-control form-control-lg" placeholder="Your Name">
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" class="form-control form-control-lg" placeholder="Your Email">
+                            </div>
+                            <div class="mb-3">
+                                <input type="tel" class="form-control form-control-lg" placeholder="Your Phone">
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control form-control-lg" rows="4"
+                                    placeholder="Your Message"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 py-3"
+                                style="background: var(--primary-orange); border: none;">Send Message <i
+                                    class="fas fa-paper-plane ms-2"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-widget">
+                        <h4>About Us</h4>
+                        <p>M/s 1.5 Gamma Consultants Pvt. Ltd. is a trusted leader in providing innovative
+                            architectural, structural, and project management solutions.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-widget">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><i class="fas fa-chevron-right"></i> <a href="#">Home</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="#">About Us</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="#">Our Services</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="#">Portfolio</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="#">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-widget">
+                        <h4>Contact Info</h4>
+                        <ul class="footer-links">
+                            <li><i class="fas fa-map-marker-alt"></i> 286/2274, Motilal Nagar No. 01, Near Siddharth
+                                Hospital, Goregaon (W), Mumbai - 400 104</li>
+                            <li><i class="fas fa-phone"></i> +91 940 570 7774</li>
+                            <li><i class="fas fa-phone"></i> +91 532 1843 1414</li>
+                            <li><i class="fas fa-envelope"></i> info@assureproject.co.in</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>2026 © All rights reserved by M/s 1.5 Gamma Consultants Pvt. Ltd.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating CTA -->
+    <!-- <div class="floating-cta">
+        <a href="tel:+91 91131 57210" class="cta-item call">
+            <i class="fas fa-phone-alt"></i>
+            <span class="cta-tooltip">Call Now</span>
+        </a>
+        <a href="https://wa.me/919405707774" class="cta-item whatsapp" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            <span class="cta-tooltip">WhatsApp</span>
+        </a>
+        <a href="mailto: info@assureproject.co.in" class="cta-item email">
+            <i class="fas fa-envelope"></i>
+            <span class="cta-tooltip">Email Us</span>
+        </a>
+    </div> -->
+
+     <!-- MAIN FLOATING CTA BAR -->
+        <div class="cta-floating-bar" id="ctaBar">
+            <!-- Logo Section -->
+            <div class="cta-logo">
+
+                <div class="cta-logo-text">
+                    <strong>ASSURE</strong>
+                    CONSULTANTS
+                </div>
+            </div>
+
+            <!-- Contact Items -->
+            <div class="cta-items">
+                <a href="tel:+919405707774" class="cta-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>
+                        <strong>Call Us</strong>
+                        <small class="small-text">+91 94057 07774</small>
+                    </span>
+                </a>
+
+                <a href="https://wa.me/919405707774" class="cta-item" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>
+                        <strong>WhatsApp</strong>
+                        <small class="small-text">24/7 Support</small>
+                    </span>
+                </a>
+
+                <a href="mailto:prasannajoshi@ASSUREconsultants.in" class="cta-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>
+                        <strong>Email</strong>
+                        <small class="small-text">prasannajoshi</small>
+                    </span>
+                </a>
+            </div>
+
+            <!-- Main CTA Button -->
+            <a href="#contact" class="cta-button">
+                Get a Quote
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+            <!-- Close Button -->
+            <button class="cta-close" onclick="closeCTA()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <!-- Alternative Floating Icons (WhatsApp & Call) -->
+        <a href="https://wa.me/919405707774" class="whatsapp-float" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            <span class="float-tooltip">Chat on WhatsApp</span>
+        </a>
+
+        <a href="tel:+919405707774" class="call-float">
+            <i class="fas fa-phone-alt"></i>
+            <span class="float-tooltip">Call Now</span>
+        </a>
+
+        <script>
+            // Close CTA Bar function
+            function closeCTA() {
+                document.getElementById('ctaBar').style.display = 'none';
+            }
+
+            // Hide/show on scroll (optional)
+            let lastScroll = 0;
+            const ctaBar = document.getElementById('ctaBar');
+
+            window.addEventListener('scroll', () => {
+                const currentScroll = window.pageYOffset;
+
+                // Hide when scrolling down, show when scrolling up
+                if (currentScroll > lastScroll && currentScroll > 500) {
+                    ctaBar.classList.add('hide');
+                } else {
+                    ctaBar.classList.remove('hide');
+                }
+
+                lastScroll = currentScroll;
+            });
+
+            // Auto-hide after 10 seconds? (optional)
+            setTimeout(() => {
+                ctaBar.classList.add('hide');
+                setTimeout(() => {
+                    ctaBar.classList.remove('hide');
+                }, 3000); // Show again after 3 seconds
+            }, 10000);
+
+            // Track clicks (for analytics)
+            document.querySelectorAll('.cta-item, .cta-button').forEach(item => {
+                item.addEventListener('click', function (e) {
+                    console.log('CTA Clicked:', this.href || this.innerText);
+                    // You can add Google Analytics tracking here
+                });
+            });
+        </script>
+   <!-- Bootstrap JS (only for carousel) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<!-- Custom JS -->
+<script>
+    // Initialize AOS
+    AOS.init({
+        duration: 1000,
+        once: true,
+        offset: 100
+    });
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', function () {
+        const navbar = document.querySelector('.navbar');
+        if (window.scrollY > 100) {
+            navbar.classList.add('sticky');
+        } else {
+            navbar.classList.remove('sticky');
+        }
+    });
+
+    // Mobile menu toggle
+    function toggleMenu() {
+        const navMenu = document.getElementById('navMenu');
+        navMenu.classList.toggle('active');
+    }
+
+    // Custom dropdown functionality
+    document.querySelectorAll('.nav-item > .nav-link').forEach(link => {
+        if (link.nextElementSibling && link.nextElementSibling.classList.contains('dropdown-menu-custom')) {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                
+                // Close other open dropdowns
+                document.querySelectorAll('.dropdown-menu-custom.show').forEach(menu => {
+                    if (menu !== this.nextElementSibling) {
+                        menu.classList.remove('show');
+                    }
+                });
+                
+                // Toggle current dropdown
+                this.nextElementSibling.classList.toggle('show');
+            });
+        }
+    });
+
+    // Close dropdown when clicking outside
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.nav-item')) {
+            document.querySelectorAll('.dropdown-menu-custom.show').forEach(menu => {
+                menu.classList.remove('show');
+            });
+        }
+    });
+
+    // Close mobile menu when clicking a link
+    document.querySelectorAll('.nav-link, .dropdown-item-custom').forEach(link => {
+        link.addEventListener('click', () => {
+            document.getElementById('navMenu').classList.remove('active');
+        });
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+
+    // Counter animation for stats
+    function animateNumbers() {
+        const stats = document.querySelectorAll('.stat-number');
+        stats.forEach(stat => {
+            const target = parseInt(stat.innerText);
+            let current = 0;
+            const increment = target / 50;
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    stat.innerText = target;
+                    clearInterval(timer);
+                } else {
+                    stat.innerText = Math.floor(current);
+                }
+            }, 30);
+        });
+    }
+
+    // Trigger counter when stats section is in view
+    const statsSection = document.querySelector('.stats-section');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animateNumbers();
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.5 });
+
+    observer.observe(statsSection);
+</script>er.observe(statsSection);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,1831 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASSURE Consultants Pvt. Ltd.</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- <link rel="stylesheet" href="./css/style.css"> -->
+    <link rel="stylesheet" href="./css/responsive.css">
+    <style>
+         
+       
+       
+       * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #333333;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Top Bar Styles */
+        .top-bar {
+            background-color: #1a2b3c;
+            color: #ffffff;
+            padding: 8px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+            border-bottom: 3px solid #0d1ea2;
+        }
+
+        .top-bar a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .top-bar i {
+            color: #fdd398;
+            margin-right: 8px;
+        }
+
+        /* Main Header */
+        .main-header {
+            background-color: #ffffff;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            flex-wrap: wrap;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-number {
+            background-color: #0d1ea2;
+            color: #ffffff;
+            font-size: 32px;
+            font-weight: bold;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+        }
+
+        .logo-text h1 {
+            font-size: 24px;
+            color: #1a2b3c;
+            line-height: 1.2;
+            font-weight: 700;
+        }
+
+        .logo-text .ASSURE {
+            font-size: 28px;
+            letter-spacing: 2px;
+        }
+
+        .iso-badge {
+            background-color: #1a2b3c;
+            color: #ffffff;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-top: 5px;
+            display: inline-block;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            align-items: center;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #1a2b3c;
+            font-weight: 500;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #0d1ea2;
+        }
+
+        .contact-nav-btn {
+            background-color: #0d1ea2;
+            color: #ffffff !important;
+            padding: 15px 26px;
+            border-radius: 30px;
+            font-weight: 600;
+        }
+
+        .contact-nav-btn:hover {
+            background-color: #ffd299;
+        }
+
+        /* Hero Slider Section */
+        .hero-slider {
+            position: relative;
+            height: 500px;
+            overflow: hidden;
+        }
+
+        .slider-container {
+            position: relative;
+            height: 100%;
+        }
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .slide.active {
+            opacity: 1;
+        }
+
+        .slide:nth-child(1) {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1487958449943-2429e8be8625?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+        }
+
+        .slide:nth-child(2) {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=2071&q=80');
+            background-size: cover;
+        }
+
+        .slide:nth-child(3) {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+        }
+
+        .slide-content {
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        .slide-content h2 {
+            font-size: 56px;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+
+        .slide-content h2 span {
+            font-weight: 700;
+            color: #0d1ea2;
+        }
+
+        .slide-content h3 {
+            font-size: 32px;
+            color: #0d1ea2;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .slide-content p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+
+        .slider-btn {
+            background-color: #0d1ea2;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 15px 40px;
+            border-radius: 40px;
+            display: inline-block;
+            font-weight: 600;
+            font-size: 18px;
+            transition: background-color 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .slider-btn:hover {
+            background-color: #e55e00;
+        }
+
+        .slider-dots {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 15px;
+            z-index: 10;
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .dot.active {
+            background-color: #0d1ea2;
+            transform: scale(1.3);
+        }
+
+        .slider-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 50px;
+            height: 50px;
+            background-color: rgb(255 210 155 / 43%);
+            border: 2px solid #0d1ea2;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-size: 24px;
+            cursor: pointer;
+            z-index: 10;
+            transition: all 0.3s;
+        }
+
+        .slider-arrow:hover {
+            background-color: #0d1ea2;
+        }
+
+        .prev-arrow {
+            left: 30px;
+        }
+
+        .next-arrow {
+            right: 30px;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0;
+            padding: 50px 5%;
+            background-color: #ffffff;
+        }
+
+        .service-card {
+            padding: 35px 25px;
+            border-right: 1px solid #e0e0e0;
+            transition: all 0.3s;
+        }
+
+        .service-card:last-child {
+            border-right: none;
+        }
+
+        .service-card:hover {
+            background-color: #f8f9fa;
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            font-size: 40px;
+            color: #0d1ea2;
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            color: #1a2b3c;
+            font-size: 20px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .service-card p {
+            color: #666666;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        /* Welcome Section */
+        .welcome-section {
+            padding: 60px 5%;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+
+        .welcome-title {
+            font-size: 36px;
+            color: #1a2b3c;
+            margin-bottom: 30px;
+        }
+
+        .welcome-title span {
+            color: #0d1ea2;
+            font-weight: 700;
+        }
+
+        .welcome-text {
+            max-width: 1000px;
+            margin: 0 auto 30px;
+            color: #666666;
+            font-size: 16px;
+            line-height: 1.9;
+        }
+
+        .read-more {
+            color: #0d1ea2;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 18px;
+            display: inline-block;
+        }
+
+        .read-more:after {
+            content: " >>";
+        }
+
+        /* Stats Section */
+        .stats-section {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            padding: 60px 5%;
+            background-color: #1a2b3c;
+            color: #ffffff;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 48px;
+            color: #0d1ea2;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .stat-item p {
+            font-size: 20px;
+            font-weight: 500;
+        }
+
+        /* Timeline Section */
+        .timeline-section {
+            padding: 60px 5%;
+            background-color: #ffffff;
+            text-align: center;
+        }
+
+        .timeline-title {
+            font-size: 36px;
+            color: #1a2b3c;
+            margin-bottom: 30px;
+        }
+
+        /* Goals Section */
+        .goals-section {
+            padding: 40px 5% 60px;
+            background-color: #ffffff;
+            text-align: center;
+        }
+
+        .goals-title {
+            font-size: 32px;
+            color: #1a2b3c;
+            margin-bottom: 30px;
+        }
+
+        .goals-quote {
+            font-size: 18px;
+            color: #333;
+            font-style: italic;
+            max-width: 1000px;
+            margin: 0 auto 50px;
+            line-height: 1.8;
+            position: relative;
+        }
+
+        .goals-quote:before {
+            content: '"';
+            font-size: 60px;
+            color: #0d1ea2;
+            position: absolute;
+            left: -30px;
+            top: -20px;
+            opacity: 0.5;
+        }
+
+        .goals-quote:after {
+            content: '"';
+            font-size: 60px;
+            color: #0d1ea2;
+            position: absolute;
+            right: -30px;
+            bottom: -40px;
+            opacity: 0.5;
+        }
+
+        .goals-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .goal-item {
+            text-align: left;
+        }
+
+        .goal-icon {
+            font-size: 48px;
+            color: #0d1ea2;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .goal-item p {
+            color: #666666;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* Vision Mission Section */
+        .vision-mission-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            padding: 60px 5%;
+            background-color: #f8f9fa;
+        }
+
+        .vision-box,
+        .mission-box {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .vision-box h3,
+        .mission-box h3 {
+            color: #1a2b3c;
+            font-size: 28px;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .vision-box h3:after,
+        .mission-box h3:after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: #0d1ea2;
+        }
+
+        .vision-box p,
+        .mission-box p {
+            color: #666666;
+            line-height: 1.9;
+            font-size: 15px;
+        }
+
+        /* Process Section */
+        .process-section {
+            padding: 60px 5%;
+            background-color: #ffffff;
+            text-align: center;
+        }
+
+        .process-section h2 {
+            font-size: 36px;
+            color: #1a2b3c;
+            margin-bottom: 30px;
+        }
+
+        .process-section p {
+            max-width: 900px;
+            margin: 0 auto;
+            color: #666666;
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        /* Services List Section */
+        .services-list-section {
+            padding: 60px 5%;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+
+        .services-list-title {
+            font-size: 32px;
+            color: #1a2b3c;
+            margin-bottom: 15px;
+        }
+
+        .services-subtitle {
+            color: #0d1ea2;
+            font-size: 20px;
+            margin-bottom: 40px;
+            font-weight: 600;
+        }
+
+        .services-grid-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .service-list-item {
+            background-color: #ffffff;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 8px;
+            transition: all 0.3s;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-list-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(255, 107, 0, 0.2);
+        }
+
+        .service-list-item i {
+            font-size: 40px;
+            color: #0d1ea2;
+            margin-bottom: 15px;
+        }
+
+        .service-list-item h4 {
+            color: #1a2b3c;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        /* Team Section */
+        .team-section {
+            padding: 60px 5%;
+            background-color: #ffffff;
+            text-align: center;
+        }
+
+        .team-section h2 {
+            font-size: 32px;
+            color: #1a2b3c;
+            margin-bottom: 15px;
+        }
+
+        .team-section>p {
+            color: #0d1ea2;
+            font-size: 18px;
+            margin-bottom: 40px;
+            font-weight: 500;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .team-member {
+            background-color: #f8f9fa;
+            padding: 35px 25px;
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+
+        .team-member:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .team-member i {
+            font-size: 80px;
+            color: #1a2b3c;
+            margin-bottom: 20px;
+        }
+
+        .team-member h4 {
+            color: #1a2b3c;
+            font-size: 22px;
+            margin: 15px 0 5px;
+            font-weight: 700;
+        }
+
+        .team-member .position {
+            color: #0d1ea2;
+            font-weight: 600;
+            margin: 10px 0;
+            font-size: 15px;
+        }
+
+        /* Contact Map Section */
+        .contact-map-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+            background-color: #ffffff;
+        }
+
+        .contact-info-box {
+            padding: 50px;
+            background-color: #f8f9fa;
+        }
+
+        .contact-number {
+            font-size: 42px;
+            color: #0d1ea2;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .contact-address {
+            color: #1a2b3c;
+            font-size: 18px;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+
+        .contact-subtitle {
+            color: #0d1ea2;
+            font-size: 20px;
+            margin: 25px 0 10px;
+            font-weight: 600;
+        }
+
+        .contact-detail {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+            color: #666666;
+        }
+
+        .contact-detail i {
+            color: #0d1ea2;
+            width: 25px;
+            font-size: 18px;
+        }
+
+        .contact-detail a {
+            color: #666666;
+            text-decoration: none;
+        }
+
+        .contact-detail a:hover {
+            color: #0d1ea2;
+        }
+
+        .map-box {
+            /* background-color: #e0e0e0; */
+            padding: 50px;
+            /* display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 600px;
+            background-image: linear-gradient(45deg, #ccc 25%, transparent 25%),
+                              linear-gradient(-45deg, #ccc 25%, transparent 25%),
+                              linear-gradient(45deg, transparent 75%, #ccc 75%),
+                              linear-gradient(-45deg, transparent 75%, #ccc 75%);
+            background-size: 20px 20px;
+            background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+            position: relative; */
+        }
+
+        .map-directions {
+            background-color: #ffffff;
+            padding: 20px 40px;
+            border-radius: 40px;
+            font-size: 18px;
+            font-weight: 600;
+            color: #1a2b3c;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .map-view-link {
+            color: #0d1ea2;
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .map-keyboard {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            font-size: 12px;
+            color: #666666;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 5px 15px;
+            border-radius: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a2b3c;
+            color: #ffffff;
+            padding: 50px 5% 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1.5fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h3 {
+            color: #fdd399;
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .footer-col p {
+            color: #cccccc;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: #cccccc;
+            text-decoration: none;
+            transition: color 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-links a:hover {
+            color: #0d1ea2;
+        }
+
+        .footer-links i {
+            color: #fdd399;
+            font-size: 14px;
+        }
+
+        .contact-info-footer {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+            color: #cccccc;
+        }
+
+        .contact-info-footer i {
+            color: #fdd399;
+            width: 20px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #333333;
+            color: #999999;
+            font-size: 14px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+
+            .services-grid,
+            .services-grid-list,
+            .team-grid,
+            .stats-section,
+            .goals-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .vision-mission-section,
+            .contact-map-section,
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            nav ul {
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .main-header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .services-grid,
+            .services-grid-list,
+            .team-grid,
+            .stats-section,
+            .goals-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .slide-content h2 {
+                font-size: 36px;
+            }
+
+            .slide-content h3 {
+                font-size: 24px;
+            }
+
+            .slider-arrow {
+                width: 40px;
+                height: 40px;
+                font-size: 18px;
+            }
+
+            .prev-arrow {
+                left: 10px;
+            }
+
+            .next-arrow {
+                right: 10px;
+            }
+
+            .goals-quote:before,
+            .goals-quote:after {
+                display: none;
+            }
+        }
+
+        /* ===== FLOATING CTA BAR STYLES ===== */
+        .cta-floating-bar {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(49deg, #101ea3 0%, #d3d3d5 100%);
+            border-radius: 60px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2), 0 0 0 2px rgb(11 29 162 / 23%);
+            padding: 10px 20px;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            border: 1px solid rgb(13 32 161 / 56%);
+            backdrop-filter: blur(10px);
+            animation: slideUp 0.5s ease-out;
+        }
+
+        @keyframes slideUp {
+            from {
+                bottom: -100px;
+                opacity: 0;
+            }
+
+            to {
+                bottom: 30px;
+                opacity: 1;
+            }
+        }
+
+        /* Logo/Icon Section */
+        .cta-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding-right: 15px;
+            border-right: 2px solid rgba(255, 107, 0, 0.3);
+        }
+
+        .cta-logo-icon {
+            background-color: #ffd29b;
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(255, 107, 0, 0.4);
+        }
+
+        .cta-logo-text {
+            color: white;
+            font-size: 14px;
+            line-height: 1.3;
+        }
+
+        .cta-logo-text strong {
+            color: #ffd29b;
+            font-size: 16px;
+            display: block;
+        }
+
+        /* Contact Items */
+        .cta-items {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .cta-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+            padding: 8px 15px;
+            border-radius: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            width: 164px;
+        }
+
+        .cta-item:hover {
+            background: #ffd29b;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 107, 0, 0.4);
+        }
+
+        .cta-item i {
+            font-size: 18px;
+            color: #ffd29b;
+            transition: all 0.3s;
+        }
+
+        .cta-item:hover i {
+            color: white;
+        }
+
+        .cta-item span {
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .cta-item .small-text {
+            font-size: 12px;
+            opacity: 0.8;
+            display: block;
+        }
+
+        /* Main CTA Button */
+        .cta-button {
+            background: #0d1ea2;
+            color: white;
+            text-decoration: none;
+            padding: 5px 49px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s;
+            box-shadow: 0 5px 20px rgba(51, 44, 242, 0.6);
+            border: 2px solid transparent;
+        }
+
+        .cta-button:hover {
+            background: transparent;
+            border-color: #0d1ea2;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(51, 44, 242, 0.6);
+        }
+
+        .cta-button i {
+            font-size: 18px;
+            transition: transform 0.3s;
+        }
+
+        .cta-button:hover i {
+            transform: translateX(5px);
+        }
+
+        /* Close Button */
+        .cta-close {
+            background: #0c1ea4;
+            color: white;
+            text-decoration: none;
+            padding: 5px 5px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s;
+            box-shadow: 0 5px 20px rgba(51, 44, 242, 0.6);
+            border: 2px solid transparent;
+        }
+
+
+        .cta-close:hover {
+            background: #ffd29b;
+            transform: rotate(90deg);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .cta-floating-bar {
+                flex-wrap: wrap;
+                width: 90%;
+                border-radius: 30px;
+                padding: 15px;
+                gap: 15px;
+                bottom: 20px;
+            }
+
+            .cta-logo {
+                border-right: none;
+                padding-right: 0;
+                width: 100%;
+                justify-content: center;
+            }
+
+            .cta-items {
+                flex-wrap: wrap;
+                justify-content: center;
+                width: 100%;
+                gap: 10px;
+            }
+
+            .cta-button {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .cta-close {
+                position: absolute;
+                top: -10px;
+                right: 10px;
+                background: #ff6b00;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .cta-floating-bar {
+                bottom: 15px;
+                padding: 12px;
+            }
+
+            .cta-item {
+                padding: 6px 12px;
+                font-size: 13px;
+            }
+
+            .cta-item span {
+                display: none;
+            }
+
+            .cta-item i {
+                font-size: 20px;
+                margin: 0;
+            }
+
+            .cta-button {
+                padding: 10px 20px;
+                font-size: 14px;
+            }
+
+            .cta-logo-text {
+                display: none;
+            }
+        }
+
+        /* Pulse Animation for CTA Button */
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(51, 44, 242, 0.6);
+            }
+
+            70% {
+                box-shadow: 0 0 0 15px rgba(88, 57, 247, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(51, 56, 197, 0);
+            }
+        }
+
+        .cta-button {
+            animation: pulse 2s infinite;
+        }
+
+        /* Optional: Show/hide on scroll */
+        .cta-floating-bar.hide {
+            transform: translateX(-50%) translateY(100px);
+            opacity: 0;
+            transition: all 0.3s;
+        }
+
+        /* WhatsApp Sticky Icon (Alternative Style) */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 120px;
+            right: 30px;
+            background: #25d366;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 30px;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
+            z-index: 9998;
+            transition: all 0.3s;
+            animation: pulse 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1) rotate(360deg);
+            background: #20ba5a;
+        }
+
+        /* Call Sticky Icon */
+        .call-float {
+            position: fixed;
+            bottom: 187px;
+            right: 30px;
+            background: #0e1fa1;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-size: 30px;
+            box-shadow: 0 5px 20px rgb(253 211 151 / 26%);
+            z-index: 9998;
+            transition: all 0.3s;
+        }
+
+        .call-float:hover {
+            transform: scale(1.1) rotate(10deg);
+            background: #ffd29b;
+            color: rgb(0, 0, 0);
+        }
+
+        /* Tooltip for icons */
+        .float-tooltip {
+            position: absolute;
+            right: 70px;
+            background: #1a2b3c;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 30px;
+            font-size: 14px;
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+        }
+
+        .whatsapp-float:hover .float-tooltip,
+        .call-float:hover .float-tooltip {
+            opacity: 1;
+            visibility: visible;
+            right: 80px;
+        }
+
+        /*  */
+         /* Dropdown Menu */
+        .dropdown-menu {
+           position: absolute;
+    top: 100%;
+    background-color: #ffffff;
+    width: 280px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    padding: 10px 0;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+    z-index: 1000;
+    border-top: 3px solid #0d1ea2;
+    display: block;
+        }
+
+        nav ul li:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(10px);
+        }
+
+        .dropdown-menu li {
+            display: block;
+            padding: 0;
+            margin: 0;
+        }
+
+        .dropdown-menu li a {
+            padding: 12px 25px;
+            color: #1a2b3c;
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .dropdown-menu li:last-child a {
+            border-bottom: none;
+        }
+
+        .dropdown-menu li a i {
+            color: #0b1da3;
+            font-size: 16px;
+            width: 20px;
+            transition: all 0.3s;
+        }
+
+        .dropdown-menu li a:hover {
+            background-color: #fff5ec;
+            color: #0b1da3;
+            padding-left: 35px;
+        }
+
+        .dropdown-menu li a:hover i {
+            transform: scale(1.2);
+        }
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            nav ul {
+                gap: 15px;
+            }
+            
+            .dropdown-menu {
+                position: static;
+                opacity: 1;
+                visibility: visible;
+                transform: none;
+                box-shadow: none;
+                display: none;
+                width: 100%;
+            }
+            
+            nav ul li:hover .dropdown-menu {
+                display: block;
+                transform: none;
+            }
+        }
+
+       
+        
+
+            
+
+    </style>
+   
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <a href="mailto: info@assureproject.co.in"><i class="fas fa-envelope"></i> info@assureproject.co.in</a>
+        <a href="tel:+91 91131 57210"><i class="fas fa-phone-alt"></i> +91 91131 57210</a>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="logo-container">
+            <div class="logo-text">
+                <img src="./assets/images/logo.jpeg" alt="" style="position: absolute;
+               top: 3px; width: 110px;">
+            </div>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+               <li class="dropdown">
+                    <a href="#">Our Services <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#!"><i class="fas fa-tasks"></i> Project Management</a></li>
+                        <li><a href="#!"><i class="fas fa-drafting-compass"></i> Architecture & Structural Design</a></li>
+                        <li><a href="#!"><i class="fas fa-cogs"></i> Engineering Services</a></li>
+                        <li><a href="#!"><i class="fas fa-clipboard-check"></i> Quality & Execution Audit</a></li>
+                        <li><a href="#!"><i class="fas fa-headset"></i> Consulting Services</a></li>
+                        <li><a href="#!"><i class="fas fa-users"></i> Technical Manpower Services</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Portfolio +</a></li>
+                <li><a href="#" class="contact-nav-btn">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Slider Section -->
+    <section class="hero-slider">
+        <div class="slider-container">
+            <div class="slide active">
+                <div class="slide-content">
+                    <h2> AbASSURE</h2>
+                    <h3>CONSULTANTS </h3>
+                    <a href="#" class="slider-btn">Contact Us <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h2>Excellence in</h2>
+                    <h3>ARCHITECTURAL DESIGN</h3>
+                    <p>Creating innovative and sustainable spaces</p>
+                    <a href="#" class="slider-btn">View Portfolio <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h2>Structural</h2>
+                    <h3>ENGINEERING EXPERTISE</h3>
+                    <p>Safe, efficient, and innovative solutions</p>
+                    <a href="#" class="slider-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider-arrow prev-arrow" onclick="changeSlide(-1)">
+            <i class="fas fa-chevron-left"></i>
+        </div>
+        <div class="slider-arrow next-arrow" onclick="changeSlide(1)">
+            <i class="fas fa-chevron-right"></i>
+        </div>
+
+        <div class="slider-dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="services-grid">
+        <div class="service-card">
+            <div class="service-icon"><i class="fas fa-building"></i></div>
+            <h3>Architectural Services</h3>
+            <p>Our Architectural services focus on creating innovative, functional, and aesthetically pleasing designs
+                that meet the unique needs of each project.</p>
+        </div>
+        <div class="service-card">
+            <div class="service-icon"><i class="fas fa-drafting-compass"></i></div>
+            <h3>Structural Design</h3>
+            <p>Our Structural Design Engineering services provide safe, efficient, and innovative solutions tailored to
+                meet the unique needs of every project.</p>
+        </div>
+        <div class="service-card">
+            <div class="service-icon"><i class="fas fa-clipboard-check"></i></div>
+            <h3>Structural Audits</h3>
+            <p>Our Structural Audit services ensure the safety, integrity, and longevity of your buildings through
+                thorough inspections and assessments.</p>
+        </div>
+        <div class="service-card">
+            <div class="service-icon"><i class="fas fa-tasks"></i></div>
+            <h3>Project Management</h3>
+            <p>Our Project Management Consultancy services ensure seamless planning, execution, and delivery of projects
+                on time, within budget, and to the highest quality standards.</p>
+        </div>
+    </section>
+
+    <!-- Welcome Section -->
+       <section class="vision-mission-section">
+        <div class="vision-box">
+           <h2 class="welcome-title"> ABOUT ASSURE Consultants</h2>
+        <p class="welcome-text">A trusted leader in providing innovative architectural, structural, and project
+            management solutions. Dedicated to excellence, we deliver exceptional services to our esteemed clients. With
+            unwavering commitment, our expert team ensures the highest quality in design, detailed drawings, and
+            comprehensive architectural, project management, and audit services that exceed your expectations. We
+            combine technical expertise with creative design to bring your vision to life while prioritizing safety,
+            efficiency, and sustainability. </p>
+        <a href="#" class="read-more">Read More About</a>
+        </div>
+        <div class="mission-box">
+             <img src="./assets/images/about_company.jpg" alt="">
+        </div>
+    </section>
+  
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stat-item">
+            <h3>5000+</h3>
+            <p>Projects Completed</p>
+        </div>
+        <div class="stat-item">
+            <h3>100 Lac+</h3>
+            <p>Total Square Ft</p>
+        </div>
+        <div class="stat-item">
+            <h3>500+</h3>
+            <p>Satisfied Clients Executed</p>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="timeline-section">
+        <h2 class="timeline-title">Our Company Timeline</h2>
+    </section>
+
+    <!-- Goals Section -->
+    <section class="goals-section">
+        <h2 class="goals-title">Our Goals</h2>
+        <p class="goals-quote">Fueled by a Passion for Innovation and Excellence, Our Objective is to Provide
+            Exceptional Services, Generating Sustainable Value for Our Clients Over the Long Term.</p>
+
+        <div class="goals-grid">
+            <div class="goal-item">
+                <div class="goal-icon">K</div>
+                <p>Driven by innovation and excellence, our goal is to deliver high-quality services.</p>
+            </div>
+            <div class="goal-item">
+                <div class="goal-icon">G</div>
+                <p>Our goals are to innovate continuously and deliver exceptional client services to drive long-term
+                    success.</p>
+            </div>
+            <div class="goal-item">
+                <div class="goal-icon">@</div>
+                <p>We strive to achieve sustainable growth and make a positive impact on the world through our services.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="vision-mission-section">
+        <div class="vision-box">
+            <h3>Our Vision</h3>
+            <p>At M/s 1.5 ASSURE Consultants Pvt. Ltd., our vision is to be a leading provider of innovative,
+                sustainable, and reliable engineering and architectural solutions, recognized for our commitment to
+                excellence and the successful delivery of every project. We aim to set the standard for quality,
+                creativity, and efficiency in the construction and design industry, shaping the future of built
+                environments across residential, commercial, and industrial sectors.</p>
+        </div>
+        <div class="mission-box">
+            <h3>Our Mission</h3>
+            <p>At M/s 1.5 ASSURE Consultants Pvt. Ltd., our mission is to deliver innovative, sustainable, and
+                high-quality engineering and architectural solutions that exceed the expectations of our clients. We
+                strive to provide exceptional services across every stage of a project, from conceptualization to
+                completion, ensuring that each project is executed with precision, efficiency, and a commitment to
+                excellence.</p>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <h2>Our Company Process</h2>
+        <p>Our company employs a highly efficient and streamlined process to deliver our products/services to clients.
+            We follow a methodical approach that ensures each step of our process is executed with precision and
+            attention to detail</p>
+    </section>
+
+    <!-- Services List -->
+    <section class="services-list-section">
+        <h2 class="services-list-title">Services</h2>
+        <p class="services-subtitle">Best Service For Our Client</p>
+
+        <div class="services-grid-list">
+            <div class="service-list-item">
+                <i class="fas fa-draw-polygon"></i>
+                <h4>Structural Design Engineering</h4>
+            </div>
+            <div class="service-list-item">
+                <i class="fas fa-pencil-ruler"></i>
+                <h4>Architectural Services</h4>
+            </div>
+            <div class="service-list-item">
+                <i class="fas fa-industry"></i>
+                <h4>Industrial and Steel Structures</h4>
+            </div>
+            <div class="service-list-item">
+                <i class="fas fa-clipboard-list"></i>
+                <h4>Structural Audits</h4>
+            </div>
+            <div class="service-list-item">
+                <i class="fas fa-diagram-project"></i>
+                <h4>Project Management Consultancy</h4>
+            </div>
+            <div class="service-list-item">
+                <i class="fas fa-search"></i>
+                <h4>Structural Peer Review</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <h2>Best Service For Our Client</h2>
+        <p>We have an expert team to solve any problem of you</p>
+
+        <div class="team-grid">
+            <div class="team-member">
+                <i class="fas fa-user-tie"></i>
+                <h4>Prasanna Joshi</h4>
+                <div class="position"></div>
+            </div>
+            <div class="team-member">
+                <i class="fas fa-user-tie"></i>
+                <h4>Gopal Garad</h4>
+                <div class="position"></div>
+            </div>
+            <div class="team-member">
+                <i class="fas fa-user-tie"></i>
+                <h4>Ashish Manwal</h4>
+                <div class="position"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section class="contact-map-section">
+        <div class="contact-info-box">
+            <div class="contact-number">01</div>
+            <div class="contact-address">
+                286/2267, Motilal Nagar No. 1,<br>
+                Motilal Nagar, Goregaon West,<br>
+                Mumbai, Maharashtra 400104
+            </div>
+
+            <div class="contact-subtitle">Contact us</div>
+            <p style="color: #666; margin-bottom: 20px;">Get in touch for any kind of help and informations</p>
+
+            <div class="contact-subtitle">Working Address</div>
+            <p style="color: #666; margin-bottom: 20px;">286/2274, Motilal Nagar No. 01, Near Siddharth Hospital,
+                Goregaon (W), Mumbai - 400 104</p>
+
+            <div class="contact-subtitle">Call for help:</div>
+            <div class="contact-detail">
+                <i class="fas fa-phone-alt"></i>
+                <a href="tel:+91 91131 57210">+91 940 570 7774</a>
+            </div>
+            <div class="contact-detail">
+                <i class="fas fa-phone-alt"></i>
+                <a href="tel:+919372184314">+91 9372184314</a>
+            </div>
+
+            <div class="contact-subtitle">Mail us for information</div>
+            <div class="contact-detail">
+                <i class="fas fa-envelope"></i>
+                <a href="mailto: info@assureproject.co.in"> info@assureproject.co.in</a>
+            </div>
+            <div class="contact-detail">
+                <i class="fas fa-envelope"></i>
+                <a href="mailto: info@assureproject.co.in"> info@assureproject.co.in</a>
+            </div>
+            <div class="contact-detail">
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:designteam@ASSUREconsultants.in">designteam@ASSUREconsultants.in</a>
+            </div>
+        </div>
+
+        <div class="map-box">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d170888.4769657184!2d77.0441685728301!3d28.527554411419892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x52c2b7494e204dce!2sNew%20Delhi%2C%20Delhi!5e1!3m2!1sen!2sin!4v1771515263577!5m2!1sen!2sin"
+                width="600" height="700" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <div class="logo-text">
+                    <img src="./assets/images/logo.jpeg" alt="" style="
+               top: 3px; width: 110px;">
+
+                </div>
+                <p>We offer a range of services to meet our customers' needs, including customized solutions, timely
+                    delivery, and dedicated customer support.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Our Services</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <div class="contact-info-footer">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>286/2274, Motilal Nagar No. 01, Near Siddharth Hospital, Goregaon (W), Mumbai - 400 104</span>
+                </div>
+                <div class="contact-info-footer">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+91 940 570 7774 / +91 9372184314</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>2026 © All rights reserved by M/s 1.5 ASSURE Consultants Pvt. Ltd.</p>
+        </div>
+    </footer>
+    <div class="fab-container">
+        <!-- floting icon -->
+        <!-- MAIN FLOATING CTA BAR -->
+        <div class="cta-floating-bar" id="ctaBar">
+            <!-- Logo Section -->
+            <div class="cta-logo">
+
+                <div class="cta-logo-text">
+                    <strong>ASSURE</strong>
+                    CONSULTANTS
+                </div>
+            </div>
+
+            <!-- Contact Items -->
+            <div class="cta-items">
+                <a href="tel:+919405707774" class="cta-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>
+                        <strong>Call Us</strong>
+                        <small class="small-text">+91 94057 07774</small>
+                    </span>
+                </a>
+
+                <a href="https://wa.me/919405707774" class="cta-item" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>
+                        <strong>WhatsApp</strong>
+                        <small class="small-text">24/7 Support</small>
+                    </span>
+                </a>
+
+                <a href="mailto:prasannajoshi@ASSUREconsultants.in" class="cta-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>
+                        <strong>Email</strong>
+                        <small class="small-text">prasannajoshi</small>
+                    </span>
+                </a>
+            </div>
+
+            <!-- Main CTA Button -->
+            <a href="#contact" class="cta-button">
+                Get a Quote
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+            <!-- Close Button -->
+            <button class="cta-close" onclick="closeCTA()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <!-- Alternative Floating Icons (WhatsApp & Call) -->
+        <a href="https://wa.me/919405707774" class="whatsapp-float" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            <span class="float-tooltip">Chat on WhatsApp</span>
+        </a>
+
+        <a href="tel:+919405707774" class="call-float">
+            <i class="fas fa-phone-alt"></i>
+            <span class="float-tooltip">Call Now</span>
+        </a>
+
+        <script>
+            // Close CTA Bar function
+            function closeCTA() {
+                document.getElementById('ctaBar').style.display = 'none';
+            }
+
+            // Hide/show on scroll (optional)
+            let lastScroll = 0;
+            const ctaBar = document.getElementById('ctaBar');
+
+            window.addEventListener('scroll', () => {
+                const currentScroll = window.pageYOffset;
+
+                // Hide when scrolling down, show when scrolling up
+                if (currentScroll > lastScroll && currentScroll > 500) {
+                    ctaBar.classList.add('hide');
+                } else {
+                    ctaBar.classList.remove('hide');
+                }
+
+                lastScroll = currentScroll;
+            });
+
+            // Auto-hide after 10 seconds? (optional)
+            setTimeout(() => {
+                ctaBar.classList.add('hide');
+                setTimeout(() => {
+                    ctaBar.classList.remove('hide');
+                }, 3000); // Show again after 3 seconds
+            }, 10000);
+
+            // Track clicks (for analytics)
+            document.querySelectorAll('.cta-item, .cta-button').forEach(item => {
+                item.addEventListener('click', function (e) {
+                    console.log('CTA Clicked:', this.href || this.innerText);
+                    // You can add Google Analytics tracking here
+                });
+            });
+        </script>
+
+        <!-- JavaScript for Slider and Interactivity -->
+        <script>
+            let currentSlideIndex = 0;
+            const slides = document.querySelectorAll('.slide');
+            const dots = document.querySelectorAll('.dot');
+
+            function showSlide(index) {
+                if (index >= slides.length) currentSlideIndex = 0;
+                else if (index < 0) currentSlideIndex = slides.length - 1;
+                else currentSlideIndex = index;
+
+                slides.forEach((slide, i) => {
+                    slide.classList.remove('active');
+                    dots[i].classList.remove('active');
+                });
+
+                slides[currentSlideIndex].classList.add('active');
+                dots[currentSlideIndex].classList.add('active');
+            }
+
+            function changeSlide(direction) {
+                showSlide(currentSlideIndex + direction);
+            }
+
+            function currentSlide(index) {
+                showSlide(index);
+            }
+
+            // Auto slide every 5 seconds
+            setInterval(() => {
+                changeSlide(1);
+            }, 5000);
+
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // Sticky header shadow on scroll
+            window.addEventListener('scroll', function () {
+                const header = document.querySelector('.main-header');
+                if (window.scrollY > 100) {
+                    header.style.boxShadow = '0 5px 20px rgba(0,0,0,0.2)';
+                } else {
+                    header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+                }
+            });
+        </script>
+</body>
+
+</html>

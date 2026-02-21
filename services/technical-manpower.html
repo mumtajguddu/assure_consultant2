@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Manpower Services - ASSURE PROJECT CONSULTANTS</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+        <!-- style css -->
+    <link rel="stylesheet" href="../css/style.css">
+     <!-- Responsive css -->
+      <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <i class="fas fa-envelope"></i> <a href="mailto:info@assureproject.co.in">
+                        info@assureproject.co.in</a>
+                </div>
+                <div class="col-md-6 text-end">
+                    <i class="fas fa-phone-alt"></i> <a href="tel:+919113157210">+91-9113157210</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar with Custom Dropdown -->
+     <nav class="navbar">
+        <div class="container">
+            <div class="d-flex align-items-center">
+                <div class="logo-text">
+                    <img src="../assets/images/logo.jpeg" alt="Logo" style="position: absolute; top: 0px; width: 95px;">
+                </div>
+            </div>
+
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a class="nav-link" href="../index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../about.html">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="services.html">
+                        Our Services <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu-custom">
+                        <li><a class="dropdown-item-custom" href="project-management.html"><i class="fas fa-tasks"></i> Project Management</a></li>
+                        <li><a class="dropdown-item-custom" href="architecture-design.html"><i class="fas fa-drafting-compass"></i> Architecture & Structural Design</a></li>
+                        <li><a class="dropdown-item-custom" href="engineering-services.html"><i class="fas fa-cogs"></i> Engineering Services</a></li>
+                        <li><a class="dropdown-item-custom" href="quality-audit.html"><i class="fas fa-clipboard-check"></i> Quality & Execution Audit</a></li>
+                        <li><a class="dropdown-item-custom" href="consulting-services.html"><i class="fas fa-headset"></i> Consulting Services</a></li>
+                        <li><a class="dropdown-item-custom" href="technical-manpower.html"><i class="fas fa-users"></i> Technical Manpower Services</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../portfolio.html">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link contact-btn" href="../contact.html">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Technical <span>Manpower Services</span></h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="services.html">Services</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Technical Manpower Services</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Service Detail Section -->
+    <section class="service-detail-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8" data-aos="fade-right">
+                    <div class="service-main-image">
+                        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80" alt="Technical Manpower Services">
+                    </div>
+                    
+                    <h2 class="service-title">Skilled <span>Technical Manpower</span> for Your Projects</h2>
+                    
+                    <p class="service-description">At Assure Project Consultants, we understand that the success of any project depends on the quality of its workforce. Our Technical Manpower Services provide skilled, experienced, and reliable personnel to meet your project's specific requirements, whether for short-term assignments or long-term deployments.</p>
+                    
+                    <p class="service-description">We maintain a vast database of pre-screened, qualified professionals across all disciplines of construction and engineering. Our rigorous selection process ensures that you receive competent personnel who can seamlessly integrate into your team and contribute effectively to your project's success.</p>
+
+                    <h3 class="mb-4" style="color: var(--primary-dark);">Manpower Categories</h3>
+                    
+                    <div class="manpower-category" data-aos="fade-up">
+                        <h3><i class="fas fa-user-tie"></i> Engineering Professionals</h3>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Civil Engineers</li>
+                            <li><i class="fas fa-check-circle"></i> Structural Engineers</li>
+                            <li><i class="fas fa-check-circle"></i> Mechanical Engineers</li>
+                            <li><i class="fas fa-check-circle"></i> Electrical Engineers</li>
+                            <li><i class="fas fa-check-circle"></i> Project Managers</li>
+                            <li><i class="fas fa-check-circle"></i> Site Engineers</li>
+                            <li><i class="fas fa-check-circle"></i> QA/QC Engineers</li>
+                            <li><i class="fas fa-check-circle"></i> Planning Engineers</li>
+                        </ul>
+                    </div>
+
+                    <div class="manpower-category" data-aos="fade-up" data-aos-delay="100">
+                        <h3><i class="fas fa-hard-hat"></i> Supervisory Staff</h3>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Site Supervisors</li>
+                            <li><i class="fas fa-check-circle"></i> Foremen</li>
+                            <li><i class="fas fa-check-circle"></i> Safety Officers</li>
+                            <li><i class="fas fa-check-circle"></i> Quality Inspectors</li>
+                            <li><i class="fas fa-check-circle"></i> Material Controllers</li>
+                            <li><i class="fas fa-check-circle"></i> Store Keepers</li>
+                            <li><i class="fas fa-check-circle"></i> Surveyors</li>
+                            <li><i class="fas fa-check-circle"></i> Lab Technicians</li>
+                        </ul>
+                    </div>
+
+                    <div class="manpower-category" data-aos="fade-up" data-aos-delay="200">
+                        <h3><i class="fas fa-tools"></i> Skilled Technicians</h3>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Masons</li>
+                            <li><i class="fas fa-check-circle"></i> Carpenters</li>
+                            <li><i class="fas fa-check-circle"></i> Electricians</li>
+                            <li><i class="fas fa-check-circle"></i> Plumbers</li>
+                            <li><i class="fas fa-check-circle"></i> Welders</li>
+                            <li><i class="fas fa-check-circle"></i> Steel Fixers</li>
+                            <li><i class="fas fa-check-circle"></i> Shuttering Carpenters</li>
+                            <li><i class="fas fa-check-circle"></i> Equipment Operators</li>
+                        </ul>
+                    </div>
+
+                    <div class="manpower-category" data-aos="fade-up" data-aos-delay="300">
+                        <h3><i class="fas fa-drafting-compass"></i> Design & Drafting</h3>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> AutoCAD Draftsmen</li>
+                            <li><i class="fas fa-check-circle"></i> BIM Modelers</li>
+                            <li><i class="fas fa-check-circle"></i> Structural Draftsmen</li>
+                            <li><i class="fas fa-check-circle"></i> MEP Draftsmen</li>
+                            <li><i class="fas fa-check-circle"></i> 3D Visualizers</li>
+                            <li><i class="fas fa-check-circle"></i> GIS Specialists</li>
+                        </ul>
+                    </div>
+
+                    <h3 class="mb-4 mt-5" style="color: var(--primary-dark);">Our Hiring Process</h3>
+                    
+                   
+                </div>
+
+                <div class="col-lg-4" data-aos="fade-left">
+                    <div class="contact-info-box" style="background: var(--light-gray);">
+                        <h3 class="text-dark mb-4">Request Manpower</h3>
+                        <form id="quickContactForm" onsubmit="return false;">
+                            <div class="mb-3">
+                                <input type="text" class="form-control form-control-lg" placeholder="Your Name" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" class="form-control form-control-lg" placeholder="Your Email" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="tel" class="form-control form-control-lg" placeholder="Your Phone" required>
+                            </div>
+                            <div class="mb-3">
+                                <select class="form-control form-control-lg">
+                                    <option>Select Manpower Type</option>
+                                    <option>Engineers</option>
+                                    <option>Supervisors</option>
+                                    <option>Skilled Technicians</option>
+                                    <option>Draftsmen</option>
+                                    <option>Multiple Categories</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <input type="number" class="form-control form-control-lg" placeholder="Number of Personnel Required">
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 py-3"
+                                style="background: var(--primary-orange); border: none;" onclick="alert('Thank you for your requirement! We will contact you soon.')">Submit Requirement <i class="fas fa-paper-plane ms-2"></i></button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info-box mt-4" style="background: var(--primary-dark); color: white;">
+                        <h3 style="color: white;">Why Choose Our Manpower</h3>
+                        <ul class="benefits-list" style="list-style: none; padding: 0;">
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-check-circle" style="color: var(--primary-orange);"></i> Rigorous Screening Process</li>
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-check-circle" style="color: var(--primary-orange);"></i> Verified Experience & Qualifications</li>
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-check-circle" style="color: var(--primary-orange);"></i> Quick Deployment</li>
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-check-circle" style="color: var(--primary-orange);"></i> Competitive Rates</li>
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-check-circle" style="color: var(--primary-orange);"></i> Replacement Guarantee</li>
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-check-circle" style="color: var(--primary-orange);"></i> PAN India Presence</li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-info-box mt-4">
+                        <h3 class="text-dark mb-3">Need Immediate Assistance?</h3>
+                        <div class="contact-detail" style="cursor: pointer;" onclick="window.location.href='tel:+919113157210'">
+                            <i class="fas fa-phone-alt"></i>
+                            <a href="tel:+919113157210">+91-9113157210</a>
+                        </div>
+                        <div class="contact-detail" style="cursor: pointer;" onclick="window.location.href='mailto:info@assureproject.co.in'">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@assureproject.co.in">info@assureproject.co.in</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+             <div class="hiring-process">
+                        <div class="row">
+                            <div class="col-md-3 process-step">
+                                <div class="step-icon">
+                                    <i class="fas fa-clipboard-list"></i>
+                                </div>
+                                <h4>Requirement Analysis</h4>
+                                <p>Understanding your specific manpower needs and skill requirements</p>
+                            </div>
+                            <div class="col-md-3 process-step">
+                                <div class="step-icon">
+                                    <i class="fas fa-search"></i>
+                                </div>
+                                <h4>Sourcing & Screening</h4>
+                                <p>Identifying and pre-screening suitable candidates from our database</p>
+                            </div>
+                            <div class="col-md-3 process-step">
+                                <div class="step-icon">
+                                    <i class="fas fa-tasks"></i>
+                                </div>
+                                <h4>Interview & Testing</h4>
+                                <p>Technical interviews and skill assessments by experts</p>
+                            </div>
+                            <div class="col-md-3 process-step">
+                                <div class="step-icon">
+                                    <i class="fas fa-handshake"></i>
+                                </div>
+                                <h4>Deployment</h4>
+                                <p>Quick mobilization and onboarding at your site</p>
+                            </div>
+                        </div>
+                    </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="container" data-aos="fade-up">
+        <div class="cta-box">
+            <h2>Need Skilled Manpower for Your Project?</h2>
+            <p>Let us provide you with qualified and experienced technical personnel</p>
+            <a href="contact.html" class="btn">Request Manpower Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="margin-top: 80px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-widget">
+                        <a href="index.html"><img src="https://via.placeholder.com/95x95/0d1ea2/ffffff?text=ASSURE" alt="" style="width: 95px; margin-bottom: 10px;"></a>
+                        <h4>About Us</h4>
+                        <p>Assure Project Consultants Pvt. Ltd. is a trusted leader in providing innovative
+                            architectural, structural, and project management solutions.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-widget">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><i class="fas fa-chevron-right"></i> <a href="index.html">Home</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="about.html">About Us</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="services.html">Our Services</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="portfolio.html">Portfolio</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-widget">
+                        <h4>Contact Info</h4>
+                        <ul class="footer-links">
+                            <li><i class="fas fa-map-marker-alt"></i> 2343/33 Jamia Nagar No. 01, Near Jmaia (W), Delhi - 110025</li>
+                            <li><i class="fas fa-phone"></i> +91-9113157210</li>
+                            <li><i class="fas fa-phone"></i> +91-9113157204</li>
+                            <li><i class="fas fa-envelope"></i> info@assureproject.co.in</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>2026 © All rights reserved by Assure Project Consultants Pvt. Ltd.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MAIN FLOATING CTA BAR -->
+    <div class="cta-floating-bar" id="ctaBar">
+        <div class="cta-logo">
+            <div class="cta-logo-text">
+                <strong>ASSURE</strong>
+                CONSULTANTS
+            </div>
+        </div>
+        <div class="cta-items">
+            <a href="tel:+91-9113157210" class="cta-item">
+                <i class="fas fa-phone-alt"></i>
+                <span>
+                    <strong>Call Us</strong>
+                    <small class="small-text">+91-9113157210</small>
+                </span>
+            </a>
+            <a href="https://wa.me/919113157210" class="cta-item" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+                <span>
+                    <strong>WhatsApp</strong>
+                    <small class="small-text">24/7 Support</small>
+                </span>
+            </a>
+            <a href="mailto:info@assureproject.co.in" class="cta-item">
+                <i class="fas fa-envelope"></i>
+                <span>
+                    <strong>Email</strong>
+                    <small class="small-text">info@assureproject</small>
+                </span>
+            </a>
+        </div>
+        <a href="contact.html" class="cta-button">
+            Get a Quote
+            <i class="fas fa-arrow-right"></i>
+        </a>
+        <button class="cta-close" onclick="closeCTA()">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <!-- Alternative Floating Icons -->
+    <a href="https://wa.me/919113157210" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span class="float-tooltip">Chat on WhatsApp</span>
+    </a>
+    <a href="tel:+919113157210" class="call-float">
+        <i class="fas fa-phone-alt"></i>
+        <span class="float-tooltip">Call Now</span>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Close CTA Bar function
+        function closeCTA() {
+            document.getElementById('ctaBar').style.display = 'none';
+        }
+
+        // Hide/show on scroll
+        let lastScroll = 0;
+        const ctaBar = document.getElementById('ctaBar');
+
+        if (ctaBar) {
+            window.addEventListener('scroll', () => {
+                const currentScroll = window.pageYOffset;
+                if (currentScroll > lastScroll && currentScroll > 500) {
+                    ctaBar.classList.add('hide');
+                } else {
+                    ctaBar.classList.remove('hide');
+                }
+                lastScroll = currentScroll;
+            });
+        }
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('sticky');
+            } else {
+                navbar.classList.remove('sticky');
+            }
+        });
+
+        // Mobile menu toggle
+        function toggleMenu() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-link, .dropdown-item-custom').forEach(link => {
+            link.addEventListener('click', function () {
+                if (window.innerWidth <= 992) {
+                    document.getElementById('navMenu').classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

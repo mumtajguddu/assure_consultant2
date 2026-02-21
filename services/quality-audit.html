@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quality & Execution Audit - ASSURE PROJECT CONSULTANTS</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+        <!-- style css -->
+    <link rel="stylesheet" href="../css/style.css">
+     <!-- Responsive css -->
+      <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <i class="fas fa-envelope"></i> <a href="mailto:info@assureproject.co.in">
+                        info@assureproject.co.in</a>
+                </div>
+                <div class="col-md-6 text-end">
+                    <i class="fas fa-phone-alt"></i> <a href="tel:+919113157210">+91-9113157210</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar with Custom Dropdown -->
+  <nav class="navbar">
+        <div class="container">
+            <div class="d-flex align-items-center">
+                <div class="logo-text">
+                    <img src="../assets/images/logo.jpeg" alt="Logo" style="position: absolute; top: 0px; width: 95px;">
+                </div>
+            </div>
+
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a class="nav-link" href="../index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../about.html">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="services.html">
+                        Our Services <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu-custom">
+                        <li><a class="dropdown-item-custom" href="project-management.html"><i class="fas fa-tasks"></i> Project Management</a></li>
+                        <li><a class="dropdown-item-custom" href="architecture-design.html"><i class="fas fa-drafting-compass"></i> Architecture & Structural Design</a></li>
+                        <li><a class="dropdown-item-custom" href="engineering-services.html"><i class="fas fa-cogs"></i> Engineering Services</a></li>
+                        <li><a class="dropdown-item-custom" href="quality-audit.html"><i class="fas fa-clipboard-check"></i> Quality & Execution Audit</a></li>
+                        <li><a class="dropdown-item-custom" href="consulting-services.html"><i class="fas fa-headset"></i> Consulting Services</a></li>
+                        <li><a class="dropdown-item-custom" href="technical-manpower.html"><i class="fas fa-users"></i> Technical Manpower Services</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../portfolio.html">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link contact-btn" href="../contact.html">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Quality & <span>Execution Audit</span></h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="services.html">Services</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Quality & Execution Audit</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Service Detail Section -->
+    <section class="service-detail-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8" data-aos="fade-right">
+                    <div class="service-main-image">
+                        <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Quality & Execution Audit">
+                    </div>
+                    
+                    <h2 class="service-title">Ensuring Excellence Through <span>Quality & Execution Audit</span></h2>
+                    
+                    <p class="service-description">At Assure Project Consultants, our quality and execution audit services provide independent assessment and verification of construction quality, workmanship, and compliance with specifications. We help clients ensure that their projects are executed to the highest standards, identifying potential issues before they become costly problems.</p>
+                    
+                    <p class="service-description">Our team of experienced auditors conducts thorough inspections at every stage of construction, from material testing to final execution, providing detailed reports and recommendations to maintain quality standards throughout the project lifecycle.</p>
+
+                    <h3 class="mb-4" style="color: var(--primary-dark);">Our Audit Services</h3>
+                    
+                    <div class="row">
+                        <div class="col-md-6" data-aos="fade-up">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <i class="fas fa-clipboard-check"></i>
+                                </div>
+                                <h3>Quality Audit</h3>
+                                <p>Comprehensive quality audits to ensure construction meets specified standards, codes, and industry best practices.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <i class="fas fa-search"></i>
+                                </div>
+                                <h3>Structural Audit</h3>
+                                <p>Detailed structural assessments to evaluate building safety, identify defects, and recommend remedial measures.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <i class="fas fa-file-signature"></i>
+                                </div>
+                                <h3>Peer Review</h3>
+                                <p>Independent review of structural designs and calculations to validate compliance with safety standards.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <i class="fas fa-hard-hat"></i>
+                                </div>
+                                <h3>Execution Audit</h3>
+                                <p>On-site monitoring and verification of construction activities to ensure adherence to approved drawings and specifications.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="mb-4 mt-5" style="color: var(--primary-dark);">Our Audit Process</h3>
+                    
+                    <div class="audit-process">
+                        <div class="process-timeline">
+                            <div class="process-timeline-item">
+                                <h4>1. Planning & Scope Definition</h4>
+                                <p>Define audit objectives, scope, and methodology based on project requirements.</p>
+                            </div>
+                            <div class="process-timeline-item">
+                                <h4>2. Document Review</h4>
+                                <p>Review of design drawings, specifications, and quality control documents.</p>
+                            </div>
+                            <div class="process-timeline-item">
+                                <h4>3. Site Inspection</h4>
+                                <p>Comprehensive on-site inspection and testing of materials and workmanship.</p>
+                            </div>
+                            <div class="process-timeline-item">
+                                <h4>4. Analysis & Reporting</h4>
+                                <p>Detailed analysis of findings and preparation of audit report with recommendations.</p>
+                            </div>
+                            <div class="process-timeline-item">
+                                <h4>5. Follow-up</h4>
+                                <p>Verification of corrective actions and closure of audit findings.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="mb-4 mt-5" style="color: var(--primary-dark);">Types of Audits We Conduct</h3>
+                    
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="fas fa-check-circle" style="color: var(--primary-orange);"></i>
+                                <span>Pre-construction Audit</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="fas fa-check-circle" style="color: var(--primary-orange);"></i>
+                                <span>In-progress Construction Audit</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="fas fa-check-circle" style="color: var(--primary-orange);"></i>
+                                <span>Completion & Handover Audit</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="fas fa-check-circle" style="color: var(--primary-orange);"></i>
+                                <span>Periodic Health Checkups</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="fas fa-check-circle" style="color: var(--primary-orange);"></i>
+                                <span>Material Testing Audit</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="fas fa-check-circle" style="color: var(--primary-orange);"></i>
+                                <span>Safety Compliance Audit</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4" data-aos="fade-left">
+                    <div class="contact-info-box" style="background: var(--light-gray);">
+                        <h3 class="text-dark mb-4">Schedule an Audit</h3>
+                        <form id="quickContactForm" onsubmit="return false;">
+                            <div class="mb-3">
+                                <input type="text" class="form-control form-control-lg" placeholder="Your Name" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" class="form-control form-control-lg" placeholder="Your Email" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="tel" class="form-control form-control-lg" placeholder="Your Phone" required>
+                            </div>
+                            <div class="mb-3">
+                                <select class="form-control form-control-lg">
+                                    <option>Select Audit Type</option>
+                                    <option>Quality Audit</option>
+                                    <option>Structural Audit</option>
+                                    <option>Peer Review</option>
+                                    <option>Execution Audit</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 py-3"
+                                style="background: var(--primary-orange); border: none;" onclick="alert('Thank you for your interest! We will contact you soon.')">Request Audit <i class="fas fa-clipboard-check ms-2"></i></button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info-box mt-4" style="background: var(--primary-dark); color: white;">
+                        <h3 style="color: white;">Why Audit Matters</h3>
+                        <ul class="benefits-list" style="list-style: none; padding: 0;">
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-shield-alt" style="color: var(--primary-orange);"></i> Ensure Safety & Compliance</li>
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-chart-line" style="color: var(--primary-orange);"></i> Prevent Costly Rework</li>
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-clock" style="color: var(--primary-orange);"></i> Avoid Project Delays</li>
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-gavel" style="color: var(--primary-orange);"></i> Legal & Regulatory Compliance</li>
+                            <li style="color: white; border-bottom-color: rgba(255,255,255,0.1);"><i class="fas fa-star" style="color: var(--primary-orange);"></i> Enhance Building Longevity</li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-info-box mt-4">
+                        <h3 class="text-dark mb-3">Need Immediate Assistance?</h3>
+                        <div class="contact-detail" style="cursor: pointer;" onclick="window.location.href='tel:+919113157210'">
+                            <i class="fas fa-phone-alt"></i>
+                            <a href="tel:+919113157210">+91-9113157210</a>
+                        </div>
+                        <div class="contact-detail" style="cursor: pointer;" onclick="window.location.href='mailto:info@assureproject.co.in'">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@assureproject.co.in">info@assureproject.co.in</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="container" data-aos="fade-up">
+        <div class="cta-box">
+            <h2>Ensure Quality & Safety of Your Project</h2>
+            <p>Let our expert auditors help you maintain the highest standards of construction quality</p>
+            <a href="contact.html" class="btn">Schedule an Audit Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="margin-top: 80px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-widget">
+                        <a href="index.html"><img src="https://via.placeholder.com/95x95/0d1ea2/ffffff?text=ASSURE" alt="" style="width: 95px; margin-bottom: 10px;"></a>
+                        <h4>About Us</h4>
+                        <p>Assure Project Consultants Pvt. Ltd. is a trusted leader in providing innovative
+                            architectural, structural, and project management solutions.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-widget">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><i class="fas fa-chevron-right"></i> <a href="index.html">Home</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="about.html">About Us</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="services.html">Our Services</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="portfolio.html">Portfolio</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-widget">
+                        <h4>Contact Info</h4>
+                        <ul class="footer-links">
+                            <li><i class="fas fa-map-marker-alt"></i> 2343/33 Jamia Nagar No. 01, Near Jmaia (W), Delhi - 110025</li>
+                            <li><i class="fas fa-phone"></i> +91-9113157210</li>
+                            <li><i class="fas fa-phone"></i> +91-9113157204</li>
+                            <li><i class="fas fa-envelope"></i> info@assureproject.co.in</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>2026 © All rights reserved by Assure Project Consultants Pvt. Ltd.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MAIN FLOATING CTA BAR -->
+    <div class="cta-floating-bar" id="ctaBar">
+        <div class="cta-logo">
+            <div class="cta-logo-text">
+                <strong>ASSURE</strong>
+                CONSULTANTS
+            </div>
+        </div>
+        <div class="cta-items">
+            <a href="tel:+91-9113157210" class="cta-item">
+                <i class="fas fa-phone-alt"></i>
+                <span>
+                    <strong>Call Us</strong>
+                    <small class="small-text">+91-9113157210</small>
+                </span>
+            </a>
+            <a href="https://wa.me/919113157210" class="cta-item" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+                <span>
+                    <strong>WhatsApp</strong>
+                    <small class="small-text">24/7 Support</small>
+                </span>
+            </a>
+            <a href="mailto:info@assureproject.co.in" class="cta-item">
+                <i class="fas fa-envelope"></i>
+                <span>
+                    <strong>Email</strong>
+                    <small class="small-text">info@assureproject</small>
+                </span>
+            </a>
+        </div>
+        <a href="contact.html" class="cta-button">
+            Get a Quote
+            <i class="fas fa-arrow-right"></i>
+        </a>
+        <button class="cta-close" onclick="closeCTA()">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <!-- Alternative Floating Icons -->
+    <a href="https://wa.me/919113157210" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span class="float-tooltip">Chat on WhatsApp</span>
+    </a>
+    <a href="tel:+919113157210" class="call-float">
+        <i class="fas fa-phone-alt"></i>
+        <span class="float-tooltip">Call Now</span>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Close CTA Bar function
+        function closeCTA() {
+            document.getElementById('ctaBar').style.display = 'none';
+        }
+
+        // Hide/show on scroll
+        let lastScroll = 0;
+        const ctaBar = document.getElementById('ctaBar');
+
+        if (ctaBar) {
+            window.addEventListener('scroll', () => {
+                const currentScroll = window.pageYOffset;
+                if (currentScroll > lastScroll && currentScroll > 500) {
+                    ctaBar.classList.add('hide');
+                } else {
+                    ctaBar.classList.remove('hide');
+                }
+                lastScroll = currentScroll;
+            });
+        }
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('sticky');
+            } else {
+                navbar.classList.remove('sticky');
+            }
+        });
+
+        // Mobile menu toggle
+        function toggleMenu() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-link, .dropdown-item-custom').forEach(link => {
+            link.addEventListener('click', function () {
+                if (window.innerWidth <= 992) {
+                    document.getElementById('navMenu').classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
