@@ -15,10 +15,184 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="./css/style.css">
-     <!-- Responsive css -->
-      <link rel="stylesheet" href="./css/responsive.css">
-          <!-- Main JavaScript -->
-    <script src="main.js"></script>
+    <!-- Responsive css -->
+    <link rel="stylesheet" href="./css/responsive.css">
+
+    <style>
+        /* ===== SKELETON LOADING ANIMATION ===== */
+        .skeleton-container {
+            position: relative;
+            width: 100%;
+            padding: 20px 0;
+            background: transparent;
+        }
+
+        .skeleton {
+            position: relative;
+            overflow: hidden;
+            background-color: #f0f0f0;
+            border-radius: 4px;
+            animation: skeleton-pulse 1.5s ease-in-out infinite;
+        }
+
+        @keyframes skeleton-pulse {
+            0% { opacity: 0.6; }
+            50% { opacity: 1; }
+            100% { opacity: 0.6; }
+        }
+
+        .skeleton::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(90deg, 
+                transparent, 
+                rgba(255, 255, 255, 0.4), 
+                transparent);
+            animation: skeleton-loading 1.5s infinite;
+        }
+
+        @keyframes skeleton-loading {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        .skeleton-text {
+            height: 16px;
+            margin-bottom: 12px;
+            border-radius: 4px;
+            background: #e0e0e0;
+        }
+
+        .skeleton-text.title {
+            height: 28px;
+            width: 60%;
+            margin-bottom: 20px;
+            background: #d0d0d0;
+        }
+
+        .skeleton-text.small {
+            height: 12px;
+            width: 40%;
+            background: #e8e8e8;
+        }
+
+        .skeleton-text.large {
+            height: 20px;
+            width: 80%;
+            background: #d8d8d8;
+        }
+
+        .skeleton-circle {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: #e0e0e0;
+            margin: 0 auto;
+        }
+
+        .skeleton-circle.small {
+            width: 50px;
+            height: 50px;
+        }
+
+        .skeleton-image {
+            width: 100%;
+            height: 200px;
+            border-radius: 10px;
+            background: #e0e0e0;
+            margin-bottom: 20px;
+        }
+
+        .skeleton-image.hero {
+            height: 500px;
+        }
+
+        .skeleton-image.card {
+            height: 250px;
+        }
+
+        .skeleton-button {
+            width: 150px;
+            height: 45px;
+            border-radius: 30px;
+            background: #d0d0d0;
+            margin: 20px auto;
+        }
+
+        .skeleton-card {
+            background: #f8f8f8;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+            height: 100%;
+            min-height: 250px;
+        }
+
+        .skeleton-portfolio-item {
+            background: #f8f8f8;
+            border-radius: 15px;
+            overflow: hidden;
+            height: 300px;
+            margin-bottom: 30px;
+        }
+
+        .skeleton-portfolio-image {
+            width: 100%;
+            height: 200px;
+            background: #e0e0e0;
+        }
+
+        .skeleton-portfolio-content {
+            padding: 15px;
+        }
+
+        .skeleton-filter-btn {
+            display: inline-block;
+            width: 100px;
+            height: 40px;
+            border-radius: 30px;
+            background: #e0e0e0;
+            margin: 0 5px;
+        }
+
+        .skeleton-stat-item {
+            text-align: center;
+            padding: 30px;
+        }
+
+        .skeleton-stat-number {
+            width: 100px;
+            height: 50px;
+            background: #e0e0e0;
+            margin: 0 auto 10px;
+            border-radius: 5px;
+        }
+
+        .skeleton-stat-text {
+            width: 150px;
+            height: 20px;
+            background: #e0e0e0;
+            margin: 0 auto;
+            border-radius: 5px;
+        }
+
+        .content-hidden {
+            display: none !important;
+        }
+
+        .fade-in {
+            animation: fadeIn 0.5s ease forwards !important;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
 </head>
 
 <body>
@@ -61,7 +235,7 @@
                     <a class="nav-link" href="services.html">
                         Our Services <i class="fas fa-chevron-down"></i>
                     </a>
-                   <ul class="dropdown-menu-custom">
+                    <ul class="dropdown-menu-custom">
                         <li><a class="dropdown-item-custom" href="./services/project-management.html"><i class="fas fa-tasks"></i> Project Management</a></li>
                         <li><a class="dropdown-item-custom" href="./services/architecture-design.html"><i class="fas fa-drafting-compass"></i> Architecture & Structural Design</a></li>
                         <li><a class="dropdown-item-custom" href="./services/engineering-services.html"><i class="fas fa-cogs"></i> Engineering Services</a></li>
@@ -80,8 +254,8 @@
         </div>
     </nav>
 
-    <!-- Page Header -->
-    <div class="page-header">
+    <!-- Page Header (Content will be visible after skeleton) -->
+    <div class="page-header" id="pageHeader">
         <div class="container">
             <h1><span>Our</span> Portfolio</h1>
             <nav aria-label="breadcrumb">
@@ -93,8 +267,16 @@
         </div>
     </div>
 
-    <!-- Portfolio Section -->
-    <section style="padding: 60px 0;">
+    <!-- Page Header Skeleton -->
+    <div id="headerSkeleton" class="skeleton-container">
+        <div class="container text-center py-5">
+            <div class="skeleton-text title" style="width: 40%; margin: 0 auto;"></div>
+            <div class="skeleton-text small" style="width: 20%; margin: 10px auto;"></div>
+        </div>
+    </div>
+
+    <!-- Portfolio Section (Content will be visible after skeleton) -->
+    <section id="portfolioSection" style="padding: 60px 0;">
         <div class="container">
             <h2 class="section-title" data-aos="fade-up">Recent <span>Projects</span></h2>
             <p class="text-center mb-5" data-aos="fade-up" style="max-width: 800px; margin: 0 auto 40px;">A glimpse of our excellence in execution across residential, commercial, and industrial sectors.</p>
@@ -220,8 +402,130 @@
         </div>
     </section>
 
-    <!-- Stats Section -->
-    <section class="stats-section">
+    <!-- Portfolio Section Skeleton -->
+    <div id="portfolioSkeleton" class="skeleton-container">
+        <div class="container">
+            <!-- Title Skeleton -->
+            <div class="skeleton-text title" style="width: 30%; margin: 0 auto 20px;"></div>
+            <div class="skeleton-text" style="width: 60%; margin: 0 auto 30px;"></div>
+            
+            <!-- Filter Buttons Skeleton -->
+            <div class="text-center mb-4">
+                <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+                    <div class="skeleton-filter-btn"></div>
+                    <div class="skeleton-filter-btn"></div>
+                    <div class="skeleton-filter-btn"></div>
+                    <div class="skeleton-filter-btn"></div>
+                </div>
+            </div>
+            
+            <!-- Portfolio Grid Skeleton -->
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="skeleton-portfolio-item">
+                        <div class="skeleton-portfolio-image"></div>
+                        <div class="skeleton-portfolio-content">
+                            <div class="skeleton-text" style="width: 70%;"></div>
+                            <div class="skeleton-text small" style="width: 50%;"></div>
+                            <div class="skeleton-text small" style="width: 80%;"></div>
+                            <div class="skeleton-button" style="width: 100px; margin: 10px 0 0;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="skeleton-portfolio-item">
+                        <div class="skeleton-portfolio-image"></div>
+                        <div class="skeleton-portfolio-content">
+                            <div class="skeleton-text" style="width: 70%;"></div>
+                            <div class="skeleton-text small" style="width: 50%;"></div>
+                            <div class="skeleton-text small" style="width: 80%;"></div>
+                            <div class="skeleton-button" style="width: 100px; margin: 10px 0 0;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="skeleton-portfolio-item">
+                        <div class="skeleton-portfolio-image"></div>
+                        <div class="skeleton-portfolio-content">
+                            <div class="skeleton-text" style="width: 70%;"></div>
+                            <div class="skeleton-text small" style="width: 50%;"></div>
+                            <div class="skeleton-text small" style="width: 80%;"></div>
+                            <div class="skeleton-button" style="width: 100px; margin: 10px 0 0;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="skeleton-portfolio-item">
+                        <div class="skeleton-portfolio-image"></div>
+                        <div class="skeleton-portfolio-content">
+                            <div class="skeleton-text" style="width: 70%;"></div>
+                            <div class="skeleton-text small" style="width: 50%;"></div>
+                            <div class="skeleton-text small" style="width: 80%;"></div>
+                            <div class="skeleton-button" style="width: 100px; margin: 10px 0 0;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="skeleton-portfolio-item">
+                        <div class="skeleton-portfolio-image"></div>
+                        <div class="skeleton-portfolio-content">
+                            <div class="skeleton-text" style="width: 70%;"></div>
+                            <div class="skeleton-text small" style="width: 50%;"></div>
+                            <div class="skeleton-text small" style="width: 80%;"></div>
+                            <div class="skeleton-button" style="width: 100px; margin: 10px 0 0;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="skeleton-portfolio-item">
+                        <div class="skeleton-portfolio-image"></div>
+                        <div class="skeleton-portfolio-content">
+                            <div class="skeleton-text" style="width: 70%;"></div>
+                            <div class="skeleton-text small" style="width: 50%;"></div>
+                            <div class="skeleton-text small" style="width: 80%;"></div>
+                            <div class="skeleton-button" style="width: 100px; margin: 10px 0 0;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="skeleton-portfolio-item">
+                        <div class="skeleton-portfolio-image"></div>
+                        <div class="skeleton-portfolio-content">
+                            <div class="skeleton-text" style="width: 70%;"></div>
+                            <div class="skeleton-text small" style="width: 50%;"></div>
+                            <div class="skeleton-text small" style="width: 80%;"></div>
+                            <div class="skeleton-button" style="width: 100px; margin: 10px 0 0;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="skeleton-portfolio-item">
+                        <div class="skeleton-portfolio-image"></div>
+                        <div class="skeleton-portfolio-content">
+                            <div class="skeleton-text" style="width: 70%;"></div>
+                            <div class="skeleton-text small" style="width: 50%;"></div>
+                            <div class="skeleton-text small" style="width: 80%;"></div>
+                            <div class="skeleton-button" style="width: 100px; margin: 10px 0 0;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="skeleton-portfolio-item">
+                        <div class="skeleton-portfolio-image"></div>
+                        <div class="skeleton-portfolio-content">
+                            <div class="skeleton-text" style="width: 70%;"></div>
+                            <div class="skeleton-text small" style="width: 50%;"></div>
+                            <div class="skeleton-text small" style="width: 80%;"></div>
+                            <div class="skeleton-button" style="width: 100px; margin: 10px 0 0;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats Section (Content will be visible after skeleton) -->
+    <section class="stats-section" id="statsSection">
         <div class="container">
             <div class="row">
                 <div class="col-md-4" data-aos="zoom-in">
@@ -246,6 +550,32 @@
         </div>
     </section>
 
+    <!-- Stats Section Skeleton -->
+    <div id="statsSkeleton" class="skeleton-container">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="skeleton-stat-item">
+                        <div class="skeleton-stat-number"></div>
+                        <div class="skeleton-stat-text"></div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="skeleton-stat-item">
+                        <div class="skeleton-stat-number"></div>
+                        <div class="skeleton-stat-text"></div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="skeleton-stat-item">
+                        <div class="skeleton-stat-number"></div>
+                        <div class="skeleton-stat-text"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- Footer -->
     <footer>
         <div class="container">
@@ -264,7 +594,7 @@
                         <ul class="footer-links">
                             <li><i class="fas fa-chevron-right"></i> <a href="index.html">Home</a></li>
                             <li><i class="fas fa-chevron-right"></i> <a href="about.html">About Us</a></li>
-                            <li><i class="fas fa-chevron-right"></i> <a href="#services.html">Our Services</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="services.html">Our Services</a></li>
                             <li><i class="fas fa-chevron-right"></i> <a href="portfolio.html">Portfolio</a></li>
                             <li><i class="fas fa-chevron-right"></i> <a href="contact.html">Contact Us</a></li>
                         </ul>
@@ -287,17 +617,13 @@
             </div>
         </div>
     </footer>
-    <!-- Back to Top Button -->
-    <button id="backToTop" class="back-to-top" aria-label="Back to Top">
-        <i class="fas fa-arrow-up"></i>
-        <span class="back-to-top-text">Top</span>
-    </button>
 
     <!-- Back to Top Button -->
     <button id="backToTop" class="back-to-top" aria-label="Back to Top">
         <i class="fas fa-arrow-up"></i>
         <span class="back-to-top-text">Top</span>
     </button>
+
     <!-- MAIN FLOATING CTA BAR -->
     <div class="cta-floating-bar" id="ctaBar">
         <div class="cta-logo">
@@ -352,7 +678,8 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <!-- AOS JS -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <!-- Custom JS -->
+    
+    <!-- Custom JS with Skeleton Loading -->
     <script>
         // Initialize AOS
         AOS.init({
@@ -361,12 +688,140 @@
             offset: 100
         });
 
-        // Close CTA Bar function
+        // ===== SKELETON LOADING FUNCTIONALITY =====
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initially hide all content
+            document.getElementById('pageHeader').style.display = 'none';
+            document.getElementById('portfolioSection').style.display = 'none';
+            document.getElementById('statsSection').style.display = 'none';
+            
+            // Show skeletons
+            document.getElementById('headerSkeleton').style.display = 'block';
+            document.getElementById('portfolioSkeleton').style.display = 'block';
+            document.getElementById('statsSkeleton').style.display = 'block';
+            
+            // Start loading sequence
+            simulateLoading();
+        });
+
+        function simulateLoading() {
+            // Hide header skeleton and show header after 500ms
+            setTimeout(() => {
+                document.getElementById('headerSkeleton').style.display = 'none';
+                document.getElementById('pageHeader').style.display = 'block';
+                document.getElementById('pageHeader').classList.add('fade-in');
+            }, 500);
+            
+            // Hide portfolio skeleton and show portfolio after 1000ms
+            setTimeout(() => {
+                document.getElementById('portfolioSkeleton').style.display = 'none';
+                document.getElementById('portfolioSection').style.display = 'block';
+                document.getElementById('portfolioSection').classList.add('fade-in');
+                
+                // Re-initialize AOS for new content
+                AOS.refresh();
+            }, 1000);
+            
+            // Hide stats skeleton and show stats after 1500ms
+            setTimeout(() => {
+                document.getElementById('statsSkeleton').style.display = 'none';
+                document.getElementById('statsSection').style.display = 'block';
+                document.getElementById('statsSection').classList.add('fade-in');
+                
+                // Start counter animation
+                animateNumbers();
+            }, 1500);
+        }
+
+        // ===== COUNTER ANIMATION FOR STATS =====
+        function animateNumbers() {
+            const stats = document.querySelectorAll('.stat-number');
+            stats.forEach(stat => {
+                const target = parseInt(stat.innerText);
+                let current = 0;
+                const increment = target / 50;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        stat.innerText = target;
+                        clearInterval(timer);
+                    } else {
+                        stat.innerText = Math.floor(current);
+                    }
+                }, 30);
+            });
+        }
+
+        // ===== BACK TO TOP BUTTON =====
+        document.addEventListener('DOMContentLoaded', function() {
+            const backToTopButton = document.getElementById('backToTop');
+            
+            function toggleBackToTopButton() {
+                if (window.scrollY > 300) {
+                    backToTopButton.classList.add('show');
+                } else {
+                    backToTopButton.classList.remove('show');
+                }
+            }
+            
+            function scrollToTop() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+            
+            window.addEventListener('scroll', toggleBackToTopButton);
+            if (backToTopButton) {
+                backToTopButton.addEventListener('click', scrollToTop);
+            }
+            toggleBackToTopButton();
+
+            // Intersection observer for footer
+            if ('IntersectionObserver' in window) {
+                const footer = document.querySelector('footer');
+                if (footer) {
+                    const observer = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting && backToTopButton) {
+                                backToTopButton.style.bottom = '100px';
+                            } else if (backToTopButton) {
+                                backToTopButton.style.bottom = '30px';
+                            }
+                        });
+                    });
+                    observer.observe(footer);
+                }
+            }
+        });
+
+        // ===== NAVBAR FUNCTIONS =====
+        function toggleMenu() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+
         function closeCTA() {
             document.getElementById('ctaBar').style.display = 'none';
         }
 
-        // Hide/show on scroll
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('sticky');
+            } else {
+                navbar.classList.remove('sticky');
+            }
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-link, .dropdown-item-custom').forEach(link => {
+            link.addEventListener('click', function() {
+                if (window.innerWidth <= 992) {
+                    document.getElementById('navMenu').classList.remove('active');
+                }
+            });
+        });
+
+        // ===== CTA BAR SCROLL EFFECT =====
         let lastScroll = 0;
         const ctaBar = document.getElementById('ctaBar');
 
@@ -382,35 +837,11 @@
             });
         }
 
-        // Navbar scroll effect
-        window.addEventListener('scroll', function () {
-            const navbar = document.querySelector('.navbar');
-            if (window.scrollY > 100) {
-                navbar.classList.add('sticky');
-            } else {
-                navbar.classList.remove('sticky');
-            }
-        });
-
-        // Mobile menu toggle
-        function toggleMenu() {
-            const navMenu = document.getElementById('navMenu');
-            navMenu.classList.toggle('active');
-        }
-
-        // Close mobile menu when clicking a link
-        document.querySelectorAll('.nav-link, .dropdown-item-custom').forEach(link => {
-            link.addEventListener('click', function () {
-                if (window.innerWidth <= 992) {
-                    document.getElementById('navMenu').classList.remove('active');
-                }
-            });
-        });
-
-        // Portfolio Filter Function
+        // ===== PORTFOLIO FILTER FUNCTION =====
         function filterProjects(category) {
             // Update active button
-            document.querySelectorAll('.filter-btn').forEach(btn => {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            filterBtns.forEach(btn => {
                 btn.classList.remove('active');
             });
             event.target.classList.add('active');

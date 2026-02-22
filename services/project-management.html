@@ -14,10 +14,167 @@
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
-        <!-- style css -->
+    <!-- style css -->
     <link rel="stylesheet" href="../css/style.css">
-     <!-- Responsive css -->
-      <link rel="stylesheet" href="../css/responsive.css">
+    <!-- Responsive css -->
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <style>
+        /* ===== SKELETON LOADING ANIMATION ===== */
+        .skeleton-container {
+            position: relative;
+            width: 100%;
+            padding: 20px 0;
+            background: transparent;
+        }
+
+        .skeleton {
+            position: relative;
+            overflow: hidden;
+            background-color: #f0f0f0;
+            border-radius: 4px;
+            animation: skeleton-pulse 1.5s ease-in-out infinite;
+        }
+
+        @keyframes skeleton-pulse {
+            0% { opacity: 0.6; }
+            50% { opacity: 1; }
+            100% { opacity: 0.6; }
+        }
+
+        .skeleton::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(90deg, 
+                transparent, 
+                rgba(255, 255, 255, 0.4), 
+                transparent);
+            animation: skeleton-loading 1.5s infinite;
+        }
+
+        @keyframes skeleton-loading {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        .skeleton-text {
+            height: 16px;
+            margin-bottom: 12px;
+            border-radius: 4px;
+            background: #e0e0e0;
+        }
+
+        .skeleton-text.title {
+            height: 28px;
+            width: 60%;
+            margin-bottom: 20px;
+            background: #d0d0d0;
+        }
+
+        .skeleton-text.small {
+            height: 12px;
+            width: 40%;
+            background: #e8e8e8;
+        }
+
+        .skeleton-text.large {
+            height: 20px;
+            width: 80%;
+            background: #d8d8d8;
+        }
+
+        .skeleton-circle {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: #e0e0e0;
+            margin: 0 auto;
+        }
+
+        .skeleton-circle.small {
+            width: 50px;
+            height: 50px;
+        }
+
+        .skeleton-image {
+            width: 100%;
+            height: 200px;
+            border-radius: 10px;
+            background: #e0e0e0;
+            margin-bottom: 20px;
+        }
+
+        .skeleton-image.hero {
+            height: 500px;
+        }
+
+        .skeleton-image.card {
+            height: 250px;
+        }
+
+        .skeleton-button {
+            width: 150px;
+            height: 45px;
+            border-radius: 30px;
+            background: #d0d0d0;
+            margin: 20px auto;
+        }
+
+        .skeleton-card {
+            background: #f8f8f8;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+            height: 100%;
+            min-height: 250px;
+        }
+
+        .skeleton-feature-box {
+            background: #f8f8f8;
+            border-radius: 15px;
+            padding: 25px;
+            height: 100%;
+            min-height: 200px;
+        }
+
+        .skeleton-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: #e0e0e0;
+            margin: 0 auto 20px;
+        }
+
+        .skeleton-process-step {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .skeleton-step-number {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #e0e0e0;
+            margin: 0 auto 15px;
+        }
+
+        .content-hidden {
+            display: none !important;
+        }
+
+        .fade-in {
+            animation: fadeIn 0.5s ease forwards !important;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
 </head>
 
 <body>
@@ -37,7 +194,7 @@
     </div>
 
     <!-- Navbar with Custom Dropdown -->
-     <nav class="navbar">
+    <nav class="navbar">
         <div class="container">
             <div class="d-flex align-items-center">
                 <div class="logo-text">
@@ -78,13 +235,14 @@
             </ul>
         </div>
     </nav>
-    <!-- Page Header -->
-    <div class="page-header">
+
+    <!-- Page Header (Content will be visible after skeleton) -->
+    <div class="page-header" id="pageHeader">
         <div class="container">
             <h1>Project <span>Management</span></h1>
             <nav aria-label="breadcrumb">
                 <ol class="breadcrumb">
-                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
                     <li class="breadcrumb-item"><a href="services.html">Services</a></li>
                     <li class="breadcrumb-item active" aria-current="page">Project Management</li>
                 </ol>
@@ -92,8 +250,16 @@
         </div>
     </div>
 
-    <!-- Service Detail Section -->
-    <section class="service-detail-section">
+    <!-- Page Header Skeleton -->
+    <div id="headerSkeleton" class="skeleton-container">
+        <div class="container text-center py-5">
+            <div class="skeleton-text title" style="width: 40%; margin: 0 auto;"></div>
+            <div class="skeleton-text small" style="width: 30%; margin: 10px auto;"></div>
+        </div>
+    </div>
+
+    <!-- Service Detail Section (Content will be visible after skeleton) -->
+    <section class="service-detail-section" id="serviceSection">
         <div class="container">
             <div class="row">
                 <div class="col-lg-8" data-aos="fade-right">
@@ -198,39 +364,182 @@
                     </div>
                 </div>
             </div>
-            <div class="row">
-                        <div class="col-md-3 process-step" data-aos="fade-up">
-                            <div class="step-number">1</div>
-                            <h4>Initiation</h4>
-                            <p>Project definition, feasibility study, and stakeholder identification</p>
-                        </div>
-                        <div class="col-md-3 process-step" data-aos="fade-up" data-aos-delay="100">
-                            <div class="step-number">2</div>
-                            <h4>Planning</h4>
-                            <p>Detailed planning, resource allocation, and schedule development</p>
-                        </div>
-                        <div class="col-md-3 process-step" data-aos="fade-up" data-aos-delay="200">
-                            <div class="step-number">3</div>
-                            <h4>Execution</h4>
-                            <p>Coordinated execution, quality control, and progress monitoring</p>
-                        </div>
-                        <div class="col-md-3 process-step" data-aos="fade-up" data-aos-delay="300">
-                            <div class="step-number">4</div>
-                            <h4>Closure</h4>
-                            <p>Project handover, documentation, and post-project evaluation</p>
-                        </div>
-                    </div>
+            <div class="row" id="processSteps">
+                <div class="col-md-3 process-step" data-aos="fade-up">
+                    <div class="step-number">1</div>
+                    <h4>Initiation</h4>
+                    <p>Project definition, feasibility study, and stakeholder identification</p>
+                </div>
+                <div class="col-md-3 process-step" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-number">2</div>
+                    <h4>Planning</h4>
+                    <p>Detailed planning, resource allocation, and schedule development</p>
+                </div>
+                <div class="col-md-3 process-step" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-number">3</div>
+                    <h4>Execution</h4>
+                    <p>Coordinated execution, quality control, and progress monitoring</p>
+                </div>
+                <div class="col-md-3 process-step" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-number">4</div>
+                    <h4>Closure</h4>
+                    <p>Project handover, documentation, and post-project evaluation</p>
+                </div>
+            </div>
         </div>
     </section>
 
-    <!-- CTA Section -->
-    <section class="container" data-aos="fade-up">
+    <!-- Service Section Skeleton -->
+    <div id="serviceSkeleton" class="skeleton-container">
+        <div class="container">
+            <div class="row">
+                <!-- Left Column Skeleton -->
+                <div class="col-lg-8">
+                    <!-- Main Image Skeleton -->
+                    <div class="skeleton-image" style="height: 400px; margin-bottom: 30px;"></div>
+                    
+                    <!-- Title Skeleton -->
+                    <div class="skeleton-text title" style="width: 70%;"></div>
+                    
+                    <!-- Description Skeletons -->
+                    <div class="skeleton-text large"></div>
+                    <div class="skeleton-text"></div>
+                    <div class="skeleton-text"></div>
+                    <div class="skeleton-text" style="width: 90%;"></div>
+                    
+                    <!-- Subtitle Skeleton -->
+                    <div class="skeleton-text title" style="width: 35%; margin: 30px 0 20px;"></div>
+                    
+                    <!-- Feature Boxes Skeletons (4 items) -->
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="skeleton-feature-box">
+                                <div class="skeleton-icon"></div>
+                                <div class="skeleton-text title" style="width: 70%; margin: 0 auto 15px;"></div>
+                                <div class="skeleton-text"></div>
+                                <div class="skeleton-text" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="skeleton-feature-box">
+                                <div class="skeleton-icon"></div>
+                                <div class="skeleton-text title" style="width: 65%; margin: 0 auto 15px;"></div>
+                                <div class="skeleton-text"></div>
+                                <div class="skeleton-text" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="skeleton-feature-box">
+                                <div class="skeleton-icon"></div>
+                                <div class="skeleton-text title" style="width: 75%; margin: 0 auto 15px;"></div>
+                                <div class="skeleton-text"></div>
+                                <div class="skeleton-text" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="skeleton-feature-box">
+                                <div class="skeleton-icon"></div>
+                                <div class="skeleton-text title" style="width: 70%; margin: 0 auto 15px;"></div>
+                                <div class="skeleton-text"></div>
+                                <div class="skeleton-text" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Process Steps Subtitle Skeleton -->
+                    <div class="skeleton-text title" style="width: 40%; margin: 20px 0 20px;"></div>
+                    
+                    <!-- Process Steps Skeletons -->
+                    <div class="row">
+                        <div class="col-md-3">
+                            <div class="skeleton-process-step">
+                                <div class="skeleton-step-number"></div>
+                                <div class="skeleton-text" style="width: 60%; margin: 10px auto;"></div>
+                                <div class="skeleton-text small" style="width: 80%; margin: 5px auto;"></div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="skeleton-process-step">
+                                <div class="skeleton-step-number"></div>
+                                <div class="skeleton-text" style="width: 55%; margin: 10px auto;"></div>
+                                <div class="skeleton-text small" style="width: 75%; margin: 5px auto;"></div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="skeleton-process-step">
+                                <div class="skeleton-step-number"></div>
+                                <div class="skeleton-text" style="width: 65%; margin: 10px auto;"></div>
+                                <div class="skeleton-text small" style="width: 85%; margin: 5px auto;"></div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="skeleton-process-step">
+                                <div class="skeleton-step-number"></div>
+                                <div class="skeleton-text" style="width: 60%; margin: 10px auto;"></div>
+                                <div class="skeleton-text small" style="width: 80%; margin: 5px auto;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column Skeleton (Sidebar) -->
+                <div class="col-lg-4">
+                    <!-- Consultation Form Skeleton -->
+                    <div class="skeleton-card" style="margin-bottom: 30px;">
+                        <div class="skeleton-text title" style="width: 70%;"></div>
+                        <div class="skeleton-text" style="width: 100%; height: 50px; margin-bottom: 15px;"></div>
+                        <div class="skeleton-text" style="width: 100%; height: 50px; margin-bottom: 15px;"></div>
+                        <div class="skeleton-text" style="width: 100%; height: 50px; margin-bottom: 15px;"></div>
+                        <div class="skeleton-text" style="width: 100%; height: 100px; margin-bottom: 15px;"></div>
+                        <div class="skeleton-button" style="width: 100%; margin: 0;"></div>
+                    </div>
+                    
+                    <!-- Benefits List Skeleton -->
+                    <div class="skeleton-card" style="margin-bottom: 30px; background: #e0e0e0;">
+                        <div class="skeleton-text title" style="width: 60%;"></div>
+                        <div class="skeleton-text" style="width: 90%;"></div>
+                        <div class="skeleton-text" style="width: 85%;"></div>
+                        <div class="skeleton-text" style="width: 80%;"></div>
+                        <div class="skeleton-text" style="width: 75%;"></div>
+                        <div class="skeleton-text" style="width: 70%;"></div>
+                    </div>
+                    
+                    <!-- Contact Info Skeleton -->
+                    <div class="skeleton-card">
+                        <div class="skeleton-text title" style="width: 70%;"></div>
+                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                            <div class="skeleton-circle" style="width: 40px; height: 40px;"></div>
+                            <div class="skeleton-text" style="width: 70%;"></div>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <div class="skeleton-circle" style="width: 40px; height: 40px;"></div>
+                            <div class="skeleton-text" style="width: 70%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section (Content will be visible after skeleton) -->
+    <section class="container" data-aos="fade-up" id="ctaSection">
         <div class="cta-box">
             <h2>Ready to Start Your Project?</h2>
             <p>Let us help you bring your vision to life with our expert project management services</p>
-            <a href="contact.html" class="btn">Contact Us Today</a>
+            <a href="../contact.html" class="btn">Contact Us Today</a>
         </div>
     </section>
+
+    <!-- CTA Section Skeleton -->
+    <div id="ctaSkeleton" class="skeleton-container">
+        <div class="container">
+            <div class="skeleton-card" style="padding: 60px; text-align: center;">
+                <div class="skeleton-text title" style="width: 50%; margin: 0 auto 20px;"></div>
+                <div class="skeleton-text" style="width: 40%; margin: 0 auto 30px;"></div>
+                <div class="skeleton-button" style="margin: 0 auto;"></div>
+            </div>
+        </div>
+    </div>
 
     <!-- Footer -->
     <footer style="margin-top: 80px;">
@@ -238,7 +547,7 @@
             <div class="row">
                 <div class="col-lg-4">
                     <div class="footer-widget">
-                        <a href="index.html"><img src="https://via.placeholder.com/95x95/0d1ea2/ffffff?text=ASSURE" alt="" style="width: 95px; margin-bottom: 10px;"></a>
+                        <a href="../index.html"><img src="../assets/images/logo.jpeg" alt="" style="width: 95px; margin-bottom: 10px; border-radius: 5px;"></a>
                         <h4>About Us</h4>
                         <p>Assure Project Consultants Pvt. Ltd. is a trusted leader in providing innovative
                             architectural, structural, and project management solutions.</p>
@@ -248,11 +557,11 @@
                     <div class="footer-widget">
                         <h4>Quick Links</h4>
                         <ul class="footer-links">
-                            <li><i class="fas fa-chevron-right"></i> <a href="index.html">Home</a></li>
-                            <li><i class="fas fa-chevron-right"></i> <a href="about.html">About Us</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="../index.html">Home</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="../about.html">About Us</a></li>
                             <li><i class="fas fa-chevron-right"></i> <a href="services.html">Our Services</a></li>
-                            <li><i class="fas fa-chevron-right"></i> <a href="portfolio.html">Portfolio</a></li>
-                            <li><i class="fas fa-chevron-right"></i> <a href="contact.html">Contact Us</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="../portfolio.html">Portfolio</a></li>
+                            <li><i class="fas fa-chevron-right"></i> <a href="../contact.html">Contact Us</a></li>
                         </ul>
                     </div>
                 </div>
@@ -273,6 +582,12 @@
             </div>
         </div>
     </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+        <span class="back-to-top-text">Top</span>
+    </button>
 
     <!-- MAIN FLOATING CTA BAR -->
     <div class="cta-floating-bar" id="ctaBar">
@@ -305,7 +620,7 @@
                 </span>
             </a>
         </div>
-        <a href="contact.html" class="cta-button">
+        <a href="../contact.html" class="cta-button">
             Get a Quote
             <i class="fas fa-arrow-right"></i>
         </a>
@@ -328,7 +643,8 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <!-- AOS JS -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <!-- Custom JS -->
+    
+    <!-- Custom JS with Skeleton Loading -->
     <script>
         // Initialize AOS
         AOS.init({
@@ -337,12 +653,118 @@
             offset: 100
         });
 
-        // Close CTA Bar function
+        // ===== SKELETON LOADING FUNCTIONALITY =====
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initially hide all content
+            document.getElementById('pageHeader').style.display = 'none';
+            document.getElementById('serviceSection').style.display = 'none';
+            document.getElementById('ctaSection').style.display = 'none';
+            
+            // Show skeletons
+            document.getElementById('headerSkeleton').style.display = 'block';
+            document.getElementById('serviceSkeleton').style.display = 'block';
+            document.getElementById('ctaSkeleton').style.display = 'block';
+            
+            // Start loading sequence
+            simulateLoading();
+        });
+
+        function simulateLoading() {
+            // Hide header skeleton and show header after 500ms
+            setTimeout(() => {
+                document.getElementById('headerSkeleton').style.display = 'none';
+                document.getElementById('pageHeader').style.display = 'block';
+                document.getElementById('pageHeader').classList.add('fade-in');
+            }, 500);
+            
+            // Hide service skeleton and show service after 1000ms
+            setTimeout(() => {
+                document.getElementById('serviceSkeleton').style.display = 'none';
+                document.getElementById('serviceSection').style.display = 'block';
+                document.getElementById('serviceSection').classList.add('fade-in');
+                
+                // Re-initialize AOS for new content
+                AOS.refresh();
+            }, 1000);
+            
+            // Hide CTA skeleton and show CTA after 1500ms
+            setTimeout(() => {
+                document.getElementById('ctaSkeleton').style.display = 'none';
+                document.getElementById('ctaSection').style.display = 'block';
+                document.getElementById('ctaSection').classList.add('fade-in');
+            }, 1500);
+        }
+
+        // ===== BACK TO TOP BUTTON =====
+        document.addEventListener('DOMContentLoaded', function() {
+            const backToTopButton = document.getElementById('backToTop');
+            
+            function toggleBackToTopButton() {
+                if (window.scrollY > 300) {
+                    backToTopButton.classList.add('show');
+                } else {
+                    backToTopButton.classList.remove('show');
+                }
+            }
+            
+            function scrollToTop() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+            
+            window.addEventListener('scroll', toggleBackToTopButton);
+            if (backToTopButton) {
+                backToTopButton.addEventListener('click', scrollToTop);
+            }
+            toggleBackToTopButton();
+
+            // Intersection observer for footer
+            if ('IntersectionObserver' in window) {
+                const footer = document.querySelector('footer');
+                if (footer) {
+                    const observer = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting && backToTopButton) {
+                                backToTopButton.style.bottom = '100px';
+                            } else if (backToTopButton) {
+                                backToTopButton.style.bottom = '30px';
+                            }
+                        });
+                    });
+                    observer.observe(footer);
+                }
+            }
+        });
+
+        // ===== NAVBAR FUNCTIONS =====
+        function toggleMenu() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+
         function closeCTA() {
             document.getElementById('ctaBar').style.display = 'none';
         }
 
-        // Hide/show on scroll
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('sticky');
+            } else {
+                navbar.classList.remove('sticky');
+            }
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-link, .dropdown-item-custom').forEach(link => {
+            link.addEventListener('click', function() {
+                if (window.innerWidth <= 992) {
+                    document.getElementById('navMenu').classList.remove('active');
+                }
+            });
+        });
+
+        // ===== CTA BAR SCROLL EFFECT =====
         let lastScroll = 0;
         const ctaBar = document.getElementById('ctaBar');
 
@@ -357,31 +779,6 @@
                 lastScroll = currentScroll;
             });
         }
-
-        // Navbar scroll effect
-        window.addEventListener('scroll', function () {
-            const navbar = document.querySelector('.navbar');
-            if (window.scrollY > 100) {
-                navbar.classList.add('sticky');
-            } else {
-                navbar.classList.remove('sticky');
-            }
-        });
-
-        // Mobile menu toggle
-        function toggleMenu() {
-            const navMenu = document.getElementById('navMenu');
-            navMenu.classList.toggle('active');
-        }
-
-        // Close mobile menu when clicking a link
-        document.querySelectorAll('.nav-link, .dropdown-item-custom').forEach(link => {
-            link.addEventListener('click', function () {
-                if (window.innerWidth <= 992) {
-                    document.getElementById('navMenu').classList.remove('active');
-                }
-            });
-        });
     </script>
 </body>
 </html>
